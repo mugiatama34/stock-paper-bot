@@ -1,8 +1,25 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 9023.23554801941,
-  "positions": {},
+  "cash": 5483.115568161011,
+  "positions": {
+    "GDDY": {
+      "qty": 18,
+      "avg_price": 103.29000091552734,
+      "stop_price": 93.61321612766811,
+      "peak_price": 103.29000091552734,
+      "sector": "Information Technology",
+      "partial_taken": false
+    },
+    "HAS": {
+      "qty": 15,
+      "avg_price": 112.05999755859375,
+      "stop_price": 104.05735901935363,
+      "peak_price": 112.05999755859375,
+      "sector": "Consumer Discretionary",
+      "partial_taken": false
+    }
+  },
   "trades": [
     {
       "date": "2026-08-25T09:50:48.949605+00:00",
@@ -3690,6 +3707,40 @@
         "rsi14_prev": 51.45,
         "atr14": 19.84
       }
+    },
+    {
+      "date": "2026-12-01T07:51:18.795710+00:00",
+      "symbol": "GDDY",
+      "action": "BUY",
+      "qty": 18,
+      "price": 103.29,
+      "stop_price": 93.61,
+      "sector": "Information Technology",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 31.0 \u2192 34.59 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=92.86) \u00fczerinde. \u0130zleyen stop: 93.61.",
+      "indicators": {
+        "price": 103.29,
+        "sma200": 92.86,
+        "rsi14": 34.59,
+        "rsi14_prev": 31.0,
+        "atr14": 3.87
+      }
+    },
+    {
+      "date": "2026-12-01T07:51:19.356587+00:00",
+      "symbol": "HAS",
+      "action": "BUY",
+      "qty": 15,
+      "price": 112.06,
+      "stop_price": 104.06,
+      "sector": "Consumer Discretionary",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 31.34 \u2192 33.97 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=93.66) \u00fczerinde. \u0130zleyen stop: 104.06.",
+      "indicators": {
+        "price": 112.06,
+        "sma200": 93.66,
+        "rsi14": 33.97,
+        "rsi14_prev": 31.34,
+        "atr14": 3.2
+      }
     }
   ],
   "equity_history": [
@@ -4552,6 +4603,11 @@
       "date": "2026-11-28T02:10:32.961211+00:00",
       "equity": 9023.24,
       "cash": 9023.24
+    },
+    {
+      "date": "2026-12-01T07:51:19.878346+00:00",
+      "equity": 9023.24,
+      "cash": 5483.12
     }
   ]
 }

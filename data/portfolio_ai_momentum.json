@@ -1,7 +1,7 @@
 {
   "strategy": "ai_momentum",
   "starting_cash": 10000.0,
-  "cash": 4786.802471160889,
+  "cash": 828.132402420044,
   "positions": {
     "WBD": {
       "qty": 47,
@@ -14,7 +14,7 @@
     "GILD": {
       "qty": 5,
       "avg_price": 157.19000244140625,
-      "stop_price": 169.7699955531529,
+      "stop_price": 169.77999223981584,
       "peak_price": 178.2899932861328,
       "sector": "Health Care",
       "partial_taken": false
@@ -30,7 +30,7 @@
     "BIIB": {
       "qty": 1,
       "avg_price": 253.6199951171875,
-      "stop_price": 254.0842742919922,
+      "stop_price": 254.30284554617745,
       "peak_price": 269.1099853515625,
       "sector": "Health Care",
       "partial_taken": false
@@ -38,7 +38,7 @@
     "VRSK": {
       "qty": 3,
       "avg_price": 211.47000122070312,
-      "stop_price": 200.03285435267858,
+      "stop_price": 200.16571262904577,
       "peak_price": 212.75999450683594,
       "sector": "Industrials",
       "partial_taken": false
@@ -62,9 +62,65 @@
     "ROP": {
       "qty": 1,
       "avg_price": 471.9200134277344,
-      "stop_price": 463.0014386858259,
+      "stop_price": 463.0728672572545,
       "peak_price": 484.45001220703125,
       "sector": "Information Technology",
+      "partial_taken": false
+    },
+    "PDD": {
+      "qty": 13,
+      "avg_price": 88.16000366210938,
+      "stop_price": 81.94429016113281,
+      "peak_price": 88.16000366210938,
+      "sector": "Consumer Discretionary",
+      "partial_taken": false
+    },
+    "CDW": {
+      "qty": 4,
+      "avg_price": 170.07000732421875,
+      "stop_price": 154.53059941700369,
+      "peak_price": 170.07000732421875,
+      "sector": "Information Technology",
+      "partial_taken": false
+    },
+    "CSGP": {
+      "qty": 22,
+      "avg_price": 33.34000015258789,
+      "stop_price": 30.697143282209122,
+      "peak_price": 33.34000015258789,
+      "sector": "Real Estate",
+      "partial_taken": false
+    },
+    "AMZN": {
+      "qty": 2,
+      "avg_price": 258.739990234375,
+      "stop_price": 238.355708530971,
+      "peak_price": 258.739990234375,
+      "sector": "Consumer Discretionary",
+      "partial_taken": false
+    },
+    "ADP": {
+      "qty": 1,
+      "avg_price": 315.1600036621094,
+      "stop_price": 302.9642857142857,
+      "peak_price": 315.1600036621094,
+      "sector": "Industrials",
+      "partial_taken": false
+    },
+    "KHC": {
+      "qty": 13,
+      "avg_price": 25.350000381469727,
+      "stop_price": 23.85071427481515,
+      "peak_price": 25.350000381469727,
+      "sector": "Consumer Staples",
+      "partial_taken": false
+    },
+    "PYPL": {
+      "qty": 4,
+      "avg_price": 59.15999984741211,
+      "stop_price": 55.780713762555806,
+      "peak_price": 59.15999984741211,
+      "sector": "Financials",
       "partial_taken": false
     }
   },
@@ -2199,6 +2255,132 @@
       "indicators": {
         "stop_price": 103.76
       }
+    },
+    {
+      "date": "2026-12-01T07:51:13.956277+00:00",
+      "symbol": "PDD",
+      "action": "BUY",
+      "qty": 13,
+      "price": 88.16,
+      "stop_price": 81.94,
+      "sector": "Consumer Discretionary",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (82.37) ve SMA50 (80.44) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %15.2 g\u00fc\u00e7l\u00fc, RSI=67.46 (<75, tepe de\u011fil). \u0130zleyen stop: 81.94 (2xATR).",
+      "indicators": {
+        "price": 88.16,
+        "sma20": 82.37,
+        "sma50": 80.44,
+        "rsi14": 67.46,
+        "atr14": 3.11,
+        "relative_strength_20d": 0.1517
+      }
+    },
+    {
+      "date": "2026-12-01T07:51:14.505919+00:00",
+      "symbol": "CDW",
+      "action": "BUY",
+      "qty": 4,
+      "price": 170.07,
+      "stop_price": 154.53,
+      "sector": "Information Technology",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (165.5) ve SMA50 (154.1) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %14.1 g\u00fc\u00e7l\u00fc, RSI=54.37 (<75, tepe de\u011fil). \u0130zleyen stop: 154.53 (2xATR).",
+      "indicators": {
+        "price": 170.07,
+        "sma20": 165.5,
+        "sma50": 154.1,
+        "rsi14": 54.37,
+        "atr14": 7.77,
+        "relative_strength_20d": 0.1406
+      }
+    },
+    {
+      "date": "2026-12-01T07:51:15.037088+00:00",
+      "symbol": "CSGP",
+      "action": "BUY",
+      "qty": 22,
+      "price": 33.34,
+      "stop_price": 30.7,
+      "sector": "Real Estate",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (31.32) ve SMA50 (30.39) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %13.5 g\u00fc\u00e7l\u00fc, RSI=58.32 (<75, tepe de\u011fil). \u0130zleyen stop: 30.70 (2xATR).",
+      "indicators": {
+        "price": 33.34,
+        "sma20": 31.32,
+        "sma50": 30.39,
+        "rsi14": 58.32,
+        "atr14": 1.32,
+        "relative_strength_20d": 0.1352
+      }
+    },
+    {
+      "date": "2026-12-01T07:51:15.521178+00:00",
+      "symbol": "AMZN",
+      "action": "BUY",
+      "qty": 2,
+      "price": 258.74,
+      "stop_price": 238.36,
+      "sector": "Consumer Discretionary",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (258.62) ve SMA50 (255.27) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %10.7 g\u00fc\u00e7l\u00fc, RSI=45.15 (<75, tepe de\u011fil). \u0130zleyen stop: 238.36 (2xATR).",
+      "indicators": {
+        "price": 258.74,
+        "sma20": 258.62,
+        "sma50": 255.27,
+        "rsi14": 45.15,
+        "atr14": 10.19,
+        "relative_strength_20d": 0.1067
+      }
+    },
+    {
+      "date": "2026-12-01T07:51:16.107566+00:00",
+      "symbol": "ADP",
+      "action": "BUY",
+      "qty": 1,
+      "price": 315.16,
+      "stop_price": 302.96,
+      "sector": "Industrials",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (306.75) ve SMA50 (288.94) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %10.3 g\u00fc\u00e7l\u00fc, RSI=64.2 (<75, tepe de\u011fil). \u0130zleyen stop: 302.96 (2xATR).",
+      "indicators": {
+        "price": 315.16,
+        "sma20": 306.75,
+        "sma50": 288.94,
+        "rsi14": 64.2,
+        "atr14": 6.1,
+        "relative_strength_20d": 0.1027
+      }
+    },
+    {
+      "date": "2026-12-01T07:51:16.644084+00:00",
+      "symbol": "KHC",
+      "action": "BUY",
+      "qty": 13,
+      "price": 25.35,
+      "stop_price": 23.85,
+      "sector": "Consumer Staples",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (25.11) ve SMA50 (24.05) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %7.2 g\u00fc\u00e7l\u00fc, RSI=58.76 (<75, tepe de\u011fil). \u0130zleyen stop: 23.85 (2xATR).",
+      "indicators": {
+        "price": 25.35,
+        "sma20": 25.11,
+        "sma50": 24.05,
+        "rsi14": 58.76,
+        "atr14": 0.75,
+        "relative_strength_20d": 0.0717
+      }
+    },
+    {
+      "date": "2026-12-01T07:51:17.135539+00:00",
+      "symbol": "PYPL",
+      "action": "BUY",
+      "qty": 4,
+      "price": 59.16,
+      "stop_price": 55.78,
+      "sector": "Financials",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (58.16) ve SMA50 (56.38) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %6.8 g\u00fc\u00e7l\u00fc, RSI=47.22 (<75, tepe de\u011fil). \u0130zleyen stop: 55.78 (2xATR).",
+      "indicators": {
+        "price": 59.16,
+        "sma20": 58.16,
+        "sma50": 56.38,
+        "rsi14": 47.22,
+        "atr14": 1.69,
+        "relative_strength_20d": 0.0679
+      }
     }
   ],
   "equity_history": [
@@ -3061,6 +3243,11 @@
       "date": "2026-11-28T02:10:32.957311+00:00",
       "equity": NaN,
       "cash": 4786.8
+    },
+    {
+      "date": "2026-12-01T07:51:17.771533+00:00",
+      "equity": 9539.02,
+      "cash": 828.13
     }
   ]
 }

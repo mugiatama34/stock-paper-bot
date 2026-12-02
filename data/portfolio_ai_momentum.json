@@ -14,7 +14,7 @@
     "GILD": {
       "qty": 5,
       "avg_price": 157.19000244140625,
-      "stop_price": 169.77999223981584,
+      "stop_price": 170.057133265904,
       "peak_price": 178.2899932861328,
       "sector": "Health Care",
       "partial_taken": false
@@ -22,7 +22,7 @@
     "XEL": {
       "qty": 3,
       "avg_price": 77.18000030517578,
-      "stop_price": 79.30143083844867,
+      "stop_price": 79.43214525495257,
       "peak_price": 81.61000061035156,
       "sector": "Utilities",
       "partial_taken": false
@@ -38,7 +38,7 @@
     "VRSK": {
       "qty": 3,
       "avg_price": 211.47000122070312,
-      "stop_price": 200.16571262904577,
+      "stop_price": 201.34856959751673,
       "peak_price": 212.75999450683594,
       "sector": "Industrials",
       "partial_taken": false
@@ -46,7 +46,7 @@
     "CMCSA": {
       "qty": 14,
       "avg_price": 24.75,
-      "stop_price": 24.792856761387416,
+      "stop_price": 24.889999389648438,
       "peak_price": 26.079999923706055,
       "sector": "Communication Services",
       "partial_taken": false
@@ -54,7 +54,7 @@
     "MDLZ": {
       "qty": 7,
       "avg_price": 66.55999755859375,
-      "stop_price": 65.3114264351981,
+      "stop_price": 65.40714263916016,
       "peak_price": 67.80999755859375,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -62,7 +62,7 @@
     "ROP": {
       "qty": 1,
       "avg_price": 471.9200134277344,
-      "stop_price": 463.0728672572545,
+      "stop_price": 463.9071524483817,
       "peak_price": 484.45001220703125,
       "sector": "Information Technology",
       "partial_taken": false
@@ -78,8 +78,8 @@
     "CDW": {
       "qty": 4,
       "avg_price": 170.07000732421875,
-      "stop_price": 154.53059941700369,
-      "peak_price": 170.07000732421875,
+      "stop_price": 159.0660565288338,
+      "peak_price": 173.77000427246094,
       "sector": "Information Technology",
       "partial_taken": false
     },
@@ -94,15 +94,15 @@
     "AMZN": {
       "qty": 2,
       "avg_price": 258.739990234375,
-      "stop_price": 238.355708530971,
-      "peak_price": 258.739990234375,
+      "stop_price": 245.3007049560547,
+      "peak_price": 265.7349853515625,
       "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "ADP": {
       "qty": 1,
       "avg_price": 315.1600036621094,
-      "stop_price": 302.9642857142857,
+      "stop_price": 303.7285723005022,
       "peak_price": 315.1600036621094,
       "sector": "Industrials",
       "partial_taken": false
@@ -110,7 +110,7 @@
     "KHC": {
       "qty": 13,
       "avg_price": 25.350000381469727,
-      "stop_price": 23.85071427481515,
+      "stop_price": 23.854285376412527,
       "peak_price": 25.350000381469727,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -118,8 +118,8 @@
     "PYPL": {
       "qty": 4,
       "avg_price": 59.15999984741211,
-      "stop_price": 55.780713762555806,
-      "peak_price": 59.15999984741211,
+      "stop_price": 56.88885661533901,
+      "peak_price": 60.01499938964844,
       "sector": "Financials",
       "partial_taken": false
     }
@@ -3252,6 +3252,11 @@
     {
       "date": "2026-12-01T09:05:24.912611+00:00",
       "equity": 9539.02,
+      "cash": 828.13
+    },
+    {
+      "date": "2026-12-02T14:33:43.181084+00:00",
+      "equity": 9544.47,
       "cash": 828.13
     }
   ]

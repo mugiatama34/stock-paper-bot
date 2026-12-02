@@ -1,7 +1,7 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 5483.115568161011,
+  "cash": 2254.325590133667,
   "positions": {
     "GDDY": {
       "qty": 18,
@@ -14,9 +14,41 @@
     "HAS": {
       "qty": 15,
       "avg_price": 112.05999755859375,
-      "stop_price": 104.05735901935363,
+      "stop_price": 104.69944282866655,
       "peak_price": 112.05999755859375,
       "sector": "Consumer Discretionary",
+      "partial_taken": false
+    },
+    "IQV": {
+      "qty": 4,
+      "avg_price": 259.30999755859375,
+      "stop_price": 236.38500486101424,
+      "peak_price": 259.30999755859375,
+      "sector": "Health Care",
+      "partial_taken": false
+    },
+    "ELV": {
+      "qty": 2,
+      "avg_price": 382.4549865722656,
+      "stop_price": 342.8460693359375,
+      "peak_price": 382.4549865722656,
+      "sector": "Health Care",
+      "partial_taken": false
+    },
+    "ACN": {
+      "qty": 3,
+      "avg_price": 231.1199951171875,
+      "stop_price": 208.6503519330706,
+      "peak_price": 231.1199951171875,
+      "sector": "Information Technology",
+      "partial_taken": false
+    },
+    "BR": {
+      "qty": 4,
+      "avg_price": 183.32000732421875,
+      "stop_price": 172.28607722691126,
+      "peak_price": 183.32000732421875,
+      "sector": "Industrials",
       "partial_taken": false
     }
   },
@@ -3741,6 +3773,74 @@
         "rsi14_prev": 31.34,
         "atr14": 3.2
       }
+    },
+    {
+      "date": "2026-12-02T14:33:43.758734+00:00",
+      "symbol": "IQV",
+      "action": "BUY",
+      "qty": 4,
+      "price": 259.31,
+      "stop_price": 236.39,
+      "sector": "Health Care",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 25.38 \u2192 35.51 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=214.82) \u00fczerinde. \u0130zleyen stop: 236.39.",
+      "indicators": {
+        "price": 259.31,
+        "sma200": 214.82,
+        "rsi14": 35.51,
+        "rsi14_prev": 25.38,
+        "atr14": 9.17
+      }
+    },
+    {
+      "date": "2026-12-02T14:33:44.232125+00:00",
+      "symbol": "ELV",
+      "action": "BUY",
+      "qty": 2,
+      "price": 382.45,
+      "stop_price": 342.85,
+      "sector": "Health Care",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 28.96 \u2192 32.13 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=377.32) \u00fczerinde. \u0130zleyen stop: 342.85.",
+      "indicators": {
+        "price": 382.45,
+        "sma200": 377.32,
+        "rsi14": 32.13,
+        "rsi14_prev": 28.96,
+        "atr14": 15.84
+      }
+    },
+    {
+      "date": "2026-12-02T14:33:44.615326+00:00",
+      "symbol": "ACN",
+      "action": "BUY",
+      "qty": 3,
+      "price": 231.12,
+      "stop_price": 208.65,
+      "sector": "Information Technology",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 30.34 \u2192 35.38 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=187.48) \u00fczerinde. \u0130zleyen stop: 208.65.",
+      "indicators": {
+        "price": 231.12,
+        "sma200": 187.48,
+        "rsi14": 35.38,
+        "rsi14_prev": 30.34,
+        "atr14": 8.99
+      }
+    },
+    {
+      "date": "2026-12-02T14:33:45.009777+00:00",
+      "symbol": "BR",
+      "action": "BUY",
+      "qty": 4,
+      "price": 183.32,
+      "stop_price": 172.29,
+      "sector": "Industrials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 30.35 \u2192 35.92 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=163.99) \u00fczerinde. \u0130zleyen stop: 172.29.",
+      "indicators": {
+        "price": 183.32,
+        "sma200": 163.99,
+        "rsi14": 35.92,
+        "rsi14_prev": 30.35,
+        "atr14": 4.41
+      }
     }
   ],
   "equity_history": [
@@ -4613,6 +4713,11 @@
       "date": "2026-12-01T09:05:25.560962+00:00",
       "equity": 9023.24,
       "cash": 5483.12
+    },
+    {
+      "date": "2026-12-02T14:33:48.755195+00:00",
+      "equity": 8978.79,
+      "cash": 2254.33
     }
   ]
 }

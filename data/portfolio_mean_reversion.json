@@ -1,7 +1,7 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 2254.325590133667,
+  "cash": 1347.6355876922607,
   "positions": {
     "GDDY": {
       "qty": 18,
@@ -14,16 +14,16 @@
     "HAS": {
       "qty": 15,
       "avg_price": 112.05999755859375,
-      "stop_price": 104.69944282866655,
-      "peak_price": 112.05999755859375,
+      "stop_price": 105.171051126832,
+      "peak_price": 112.81999969482422,
       "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "IQV": {
       "qty": 4,
       "avg_price": 259.30999755859375,
-      "stop_price": 236.38500486101424,
-      "peak_price": 259.30999755859375,
+      "stop_price": 238.57751192365373,
+      "peak_price": 262.94000244140625,
       "sector": "Health Care",
       "partial_taken": false
     },
@@ -49,6 +49,22 @@
       "stop_price": 172.28607722691126,
       "peak_price": 183.32000732421875,
       "sector": "Industrials",
+      "partial_taken": false
+    },
+    "PM": {
+      "qty": 3,
+      "avg_price": 184.52999877929688,
+      "stop_price": 172.4032151358468,
+      "peak_price": 184.52999877929688,
+      "sector": "Consumer Staples",
+      "partial_taken": false
+    },
+    "VTR": {
+      "qty": 4,
+      "avg_price": 88.2750015258789,
+      "stop_price": 84.00625310625348,
+      "peak_price": 88.2750015258789,
+      "sector": "Real Estate",
       "partial_taken": false
     }
   },
@@ -3841,6 +3857,40 @@
         "rsi14_prev": 30.35,
         "atr14": 4.41
       }
+    },
+    {
+      "date": "2026-12-02T15:47:12.858456+00:00",
+      "symbol": "PM",
+      "action": "BUY",
+      "qty": 3,
+      "price": 184.53,
+      "stop_price": 172.4,
+      "sector": "Consumer Staples",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 28.99 \u2192 34.12 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=181.48) \u00fczerinde. \u0130zleyen stop: 172.40.",
+      "indicators": {
+        "price": 184.53,
+        "sma200": 181.48,
+        "rsi14": 34.12,
+        "rsi14_prev": 28.99,
+        "atr14": 4.85
+      }
+    },
+    {
+      "date": "2026-12-02T15:47:13.169836+00:00",
+      "symbol": "VTR",
+      "action": "BUY",
+      "qty": 4,
+      "price": 88.28,
+      "stop_price": 84.01,
+      "sector": "Real Estate",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 29.23 \u2192 37.94 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=86.77) \u00fczerinde. \u0130zleyen stop: 84.01.",
+      "indicators": {
+        "price": 88.28,
+        "sma200": 86.77,
+        "rsi14": 37.94,
+        "rsi14_prev": 29.23,
+        "atr14": 1.71
+      }
     }
   ],
   "equity_history": [
@@ -4718,6 +4768,11 @@
       "date": "2026-12-02T14:33:48.755195+00:00",
       "equity": 8978.79,
       "cash": 2254.33
+    },
+    {
+      "date": "2026-12-02T15:47:13.492228+00:00",
+      "equity": 9033.5,
+      "cash": 1347.64
     }
   ]
 }

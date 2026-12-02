@@ -1,7 +1,7 @@
 {
   "strategy": "ai_momentum",
   "starting_cash": 10000.0,
-  "cash": 828.132402420044,
+  "cash": 643.537202835083,
   "positions": {
     "WBD": {
       "qty": 47,
@@ -22,8 +22,8 @@
     "XEL": {
       "qty": 3,
       "avg_price": 77.18000030517578,
-      "stop_price": 79.43214525495257,
-      "peak_price": 81.61000061035156,
+      "stop_price": 79.89928872244698,
+      "peak_price": 82.1500015258789,
       "sector": "Utilities",
       "partial_taken": false
     },
@@ -62,16 +62,16 @@
     "ROP": {
       "qty": 1,
       "avg_price": 471.9200134277344,
-      "stop_price": 463.9071524483817,
-      "peak_price": 484.45001220703125,
+      "stop_price": 469.2721426827567,
+      "peak_price": 489.81500244140625,
       "sector": "Information Technology",
       "partial_taken": false
     },
     "PDD": {
       "qty": 13,
       "avg_price": 88.16000366210938,
-      "stop_price": 81.94429016113281,
-      "peak_price": 88.16000366210938,
+      "stop_price": 82.47357068743024,
+      "peak_price": 88.76499938964844,
       "sector": "Consumer Discretionary",
       "partial_taken": false
     },
@@ -102,25 +102,33 @@
     "ADP": {
       "qty": 1,
       "avg_price": 315.1600036621094,
-      "stop_price": 303.7285723005022,
-      "peak_price": 315.1600036621094,
+      "stop_price": 303.9685625348772,
+      "peak_price": 315.3999938964844,
       "sector": "Industrials",
       "partial_taken": false
     },
     "KHC": {
       "qty": 13,
       "avg_price": 25.350000381469727,
-      "stop_price": 23.854285376412527,
-      "peak_price": 25.350000381469727,
+      "stop_price": 23.89428492954799,
+      "peak_price": 25.420000076293945,
       "sector": "Consumer Staples",
       "partial_taken": false
     },
     "PYPL": {
       "qty": 4,
       "avg_price": 59.15999984741211,
-      "stop_price": 56.88885661533901,
-      "peak_price": 60.01499938964844,
+      "stop_price": 57.091429574149,
+      "peak_price": 60.290000915527344,
       "sector": "Financials",
+      "partial_taken": false
+    },
+    "EXC": {
+      "qty": 4,
+      "avg_price": 46.148799896240234,
+      "stop_price": 44.73451450892857,
+      "peak_price": 46.148799896240234,
+      "sector": "Utilities",
       "partial_taken": false
     }
   },
@@ -2381,6 +2389,24 @@
         "atr14": 1.69,
         "relative_strength_20d": 0.0679
       }
+    },
+    {
+      "date": "2026-12-02T15:47:11.676638+00:00",
+      "symbol": "EXC",
+      "action": "BUY",
+      "qty": 4,
+      "price": 46.15,
+      "stop_price": 44.73,
+      "sector": "Utilities",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (45.99) ve SMA50 (44.0) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %3.6 g\u00fc\u00e7l\u00fc, RSI=55.71 (<75, tepe de\u011fil). \u0130zleyen stop: 44.73 (2xATR).",
+      "indicators": {
+        "price": 46.15,
+        "sma20": 45.99,
+        "sma50": 44.0,
+        "rsi14": 55.71,
+        "atr14": 0.71,
+        "relative_strength_20d": 0.0358
+      }
     }
   ],
   "equity_history": [
@@ -3258,6 +3284,11 @@
       "date": "2026-12-02T14:33:43.181084+00:00",
       "equity": 9544.47,
       "cash": 828.13
+    },
+    {
+      "date": "2026-12-02T15:47:12.108177+00:00",
+      "equity": 9574.98,
+      "cash": 643.54
     }
   ]
 }

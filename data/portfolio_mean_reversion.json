@@ -1,7 +1,7 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 1347.6355876922607,
+  "cash": 1013.3559856414795,
   "positions": {
     "GDDY": {
       "qty": 18,
@@ -22,7 +22,7 @@
     "IQV": {
       "qty": 4,
       "avg_price": 259.30999755859375,
-      "stop_price": 238.57751192365373,
+      "stop_price": 239.50072315761022,
       "peak_price": 262.94000244140625,
       "sector": "Health Care",
       "partial_taken": false
@@ -30,16 +30,16 @@
     "ELV": {
       "qty": 2,
       "avg_price": 382.4549865722656,
-      "stop_price": 342.8460693359375,
-      "peak_price": 382.4549865722656,
+      "stop_price": 345.31813158307756,
+      "peak_price": 385.239990234375,
       "sector": "Health Care",
       "partial_taken": false
     },
     "ACN": {
       "qty": 3,
       "avg_price": 231.1199951171875,
-      "stop_price": 208.6503519330706,
-      "peak_price": 231.1199951171875,
+      "stop_price": 222.41785594395228,
+      "peak_price": 247.5749969482422,
       "sector": "Information Technology",
       "partial_taken": false
     },
@@ -54,17 +54,25 @@
     "PM": {
       "qty": 3,
       "avg_price": 184.52999877929688,
-      "stop_price": 172.4032151358468,
-      "peak_price": 184.52999877929688,
+      "stop_price": 174.1908896309989,
+      "peak_price": 186.58999633789062,
       "sector": "Consumer Staples",
       "partial_taken": false
     },
     "VTR": {
       "qty": 4,
       "avg_price": 88.2750015258789,
-      "stop_price": 84.00625310625348,
-      "peak_price": 88.2750015258789,
+      "stop_price": 84.18660654340472,
+      "peak_price": 88.3499984741211,
       "sector": "Real Estate",
+      "partial_taken": false
+    },
+    "DAL": {
+      "qty": 4,
+      "avg_price": 83.56990051269531,
+      "stop_price": 76.93240083966937,
+      "peak_price": 83.56990051269531,
+      "sector": "Industrials",
       "partial_taken": false
     }
   },
@@ -3891,6 +3899,23 @@
         "rsi14_prev": 29.23,
         "atr14": 1.71
       }
+    },
+    {
+      "date": "2026-12-03T19:00:39.834309+00:00",
+      "symbol": "DAL",
+      "action": "BUY",
+      "qty": 4,
+      "price": 83.57,
+      "stop_price": 76.93,
+      "sector": "Industrials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 31.44 \u2192 42.27 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=78.18) \u00fczerinde. \u0130zleyen stop: 76.93.",
+      "indicators": {
+        "price": 83.57,
+        "sma200": 78.18,
+        "rsi14": 42.27,
+        "rsi14_prev": 31.44,
+        "atr14": 2.65
+      }
     }
   ],
   "equity_history": [
@@ -4773,6 +4798,11 @@
       "date": "2026-12-02T15:47:13.492228+00:00",
       "equity": 9033.5,
       "cash": 1347.64
+    },
+    {
+      "date": "2026-12-03T19:00:40.219194+00:00",
+      "equity": 8979.24,
+      "cash": 1013.36
     }
   ]
 }

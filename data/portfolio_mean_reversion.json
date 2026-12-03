@@ -30,8 +30,8 @@
     "ELV": {
       "qty": 2,
       "avg_price": 382.4549865722656,
-      "stop_price": 345.31813158307756,
-      "peak_price": 385.239990234375,
+      "stop_price": 346.38714708600725,
+      "peak_price": 386.3299865722656,
       "sector": "Health Care",
       "partial_taken": false
     },
@@ -54,24 +54,24 @@
     "PM": {
       "qty": 3,
       "avg_price": 184.52999877929688,
-      "stop_price": 174.1908896309989,
-      "peak_price": 186.58999633789062,
+      "stop_price": 174.5057089669364,
+      "peak_price": 186.9949951171875,
       "sector": "Consumer Staples",
       "partial_taken": false
     },
     "VTR": {
       "qty": 4,
       "avg_price": 88.2750015258789,
-      "stop_price": 84.18660654340472,
-      "peak_price": 88.3499984741211,
+      "stop_price": 84.80660928998675,
+      "peak_price": 88.97000122070312,
       "sector": "Real Estate",
       "partial_taken": false
     },
     "DAL": {
       "qty": 4,
       "avg_price": 83.56990051269531,
-      "stop_price": 76.93240083966937,
-      "peak_price": 83.56990051269531,
+      "stop_price": 77.20249666486468,
+      "peak_price": 83.83999633789062,
       "sector": "Industrials",
       "partial_taken": false
     }
@@ -4802,6 +4802,11 @@
     {
       "date": "2026-12-03T19:00:40.219194+00:00",
       "equity": 8979.24,
+      "cash": 1013.36
+    },
+    {
+      "date": "2026-12-03T20:18:30.514275+00:00",
+      "equity": 8957.47,
       "cash": 1013.36
     }
   ]

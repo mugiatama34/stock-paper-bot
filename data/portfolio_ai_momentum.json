@@ -1,7 +1,7 @@
 {
   "strategy": "ai_momentum",
   "starting_cash": 10000.0,
-  "cash": 1198.5771961212158,
+  "cash": 1707.6172046661377,
   "positions": {
     "WBD": {
       "qty": 47,
@@ -47,14 +47,14 @@
       "qty": 1,
       "avg_price": 471.9200134277344,
       "stop_price": 469.2721426827567,
-      "peak_price": 489.81500244140625,
+      "peak_price": 492.57000732421875,
       "sector": "Information Technology",
       "partial_taken": false
     },
     "PDD": {
       "qty": 13,
       "avg_price": 88.16000366210938,
-      "stop_price": 82.47857230050224,
+      "stop_price": 82.55142865862165,
       "peak_price": 88.76499938964844,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -62,8 +62,8 @@
     "CDW": {
       "qty": 4,
       "avg_price": 170.07000732421875,
-      "stop_price": 165.65048025247154,
-      "peak_price": 182.1199951171875,
+      "stop_price": 166.86951300699798,
+      "peak_price": 183.99000549316406,
       "sector": "Information Technology",
       "partial_taken": false
     },
@@ -71,31 +71,23 @@
       "qty": 22,
       "avg_price": 33.34000015258789,
       "stop_price": 30.697143282209122,
-      "peak_price": 33.34000015258789,
+      "peak_price": 33.43000030517578,
       "sector": "Real Estate",
-      "partial_taken": false
-    },
-    "AMZN": {
-      "qty": 2,
-      "avg_price": 258.739990234375,
-      "stop_price": 245.3007049560547,
-      "peak_price": 265.7349853515625,
-      "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "ADP": {
       "qty": 1,
       "avg_price": 315.1600036621094,
-      "stop_price": 303.9685625348772,
-      "peak_price": 315.3999938964844,
+      "stop_price": 307.38856724330356,
+      "peak_price": 320.05999755859375,
       "sector": "Industrials",
       "partial_taken": false
     },
     "KHC": {
       "qty": 13,
       "avg_price": 25.350000381469727,
-      "stop_price": 23.894999640328543,
-      "peak_price": 25.420000076293945,
+      "stop_price": 24.003271920340403,
+      "peak_price": 25.540000915527344,
       "sector": "Consumer Staples",
       "partial_taken": false
     },
@@ -110,7 +102,7 @@
     "EXC": {
       "qty": 4,
       "avg_price": 46.148799896240234,
-      "stop_price": 44.81857190813337,
+      "stop_price": 44.83142852783203,
       "peak_price": 46.27000045776367,
       "sector": "Utilities",
       "partial_taken": false
@@ -126,8 +118,8 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 135.31285640171595,
-      "peak_price": 149.60000610351562,
+      "stop_price": 135.70677294049943,
+      "peak_price": 150.2899932861328,
       "sector": "Communication Services",
       "partial_taken": false
     }
@@ -2471,6 +2463,25 @@
         "atr14": 7.14,
         "relative_strength_20d": 0.2809
       }
+    },
+    {
+      "date": "2026-12-05T00:01:46.396903+00:00",
+      "symbol": "AMZN",
+      "action": "SELL",
+      "qty": 2,
+      "price": 254.52,
+      "pnl": -8.44,
+      "partial": false,
+      "sector": "Consumer Discretionary",
+      "reasoning": "Trend k\u0131r\u0131ld\u0131: fiyat (254.52) SMA50 (255.8) alt\u0131na indi.",
+      "indicators": {
+        "price": 254.52,
+        "sma20": 259.41,
+        "sma50": 255.8,
+        "rsi14": 42.89,
+        "atr14": 10.39,
+        "relative_strength_20d": -0.0152
+      }
     }
   ],
   "equity_history": [
@@ -3363,6 +3374,11 @@
       "date": "2026-12-03T20:18:29.914751+00:00",
       "equity": 9527.18,
       "cash": 1198.58
+    },
+    {
+      "date": "2026-12-05T00:01:46.877630+00:00",
+      "equity": 9553.6,
+      "cash": 1707.62
     }
   ]
 }

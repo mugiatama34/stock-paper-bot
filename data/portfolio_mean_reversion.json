@@ -1,7 +1,7 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 1013.3559856414795,
+  "cash": 1376.3159770965576,
   "positions": {
     "GDDY": {
       "qty": 18,
@@ -22,24 +22,24 @@
     "IQV": {
       "qty": 4,
       "avg_price": 259.30999755859375,
-      "stop_price": 239.50072315761022,
-      "peak_price": 262.94000244140625,
+      "stop_price": 242.06588908604212,
+      "peak_price": 265.17999267578125,
       "sector": "Health Care",
       "partial_taken": false
     },
     "ELV": {
       "qty": 2,
       "avg_price": 382.4549865722656,
-      "stop_price": 346.38714708600725,
-      "peak_price": 386.3299865722656,
+      "stop_price": 349.96537126813615,
+      "peak_price": 388.9599914550781,
       "sector": "Health Care",
       "partial_taken": false
     },
     "ACN": {
       "qty": 3,
       "avg_price": 231.1199951171875,
-      "stop_price": 222.41785594395228,
-      "peak_price": 247.5749969482422,
+      "stop_price": 229.6014360700335,
+      "peak_price": 256.6300048828125,
       "sector": "Information Technology",
       "partial_taken": false
     },
@@ -54,23 +54,15 @@
     "PM": {
       "qty": 3,
       "avg_price": 184.52999877929688,
-      "stop_price": 174.5057089669364,
-      "peak_price": 186.9949951171875,
+      "stop_price": 177.56642532348633,
+      "peak_price": 190.6199951171875,
       "sector": "Consumer Staples",
-      "partial_taken": false
-    },
-    "VTR": {
-      "qty": 4,
-      "avg_price": 88.2750015258789,
-      "stop_price": 84.80660928998675,
-      "peak_price": 88.97000122070312,
-      "sector": "Real Estate",
       "partial_taken": false
     },
     "DAL": {
       "qty": 4,
       "avg_price": 83.56990051269531,
-      "stop_price": 77.20249666486468,
+      "stop_price": 77.2358888898577,
       "peak_price": 83.83999633789062,
       "sector": "Industrials",
       "partial_taken": false
@@ -3916,6 +3908,24 @@
         "rsi14_prev": 31.44,
         "atr14": 2.65
       }
+    },
+    {
+      "date": "2026-12-05T00:01:46.893212+00:00",
+      "symbol": "VTR",
+      "action": "SELL",
+      "qty": 4,
+      "price": 90.74,
+      "pnl": 9.86,
+      "partial": false,
+      "sector": "Real Estate",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=59.23, fiyat=90.74.",
+      "indicators": {
+        "price": 90.74,
+        "sma200": 86.83,
+        "rsi14": 59.23,
+        "rsi14_prev": 45.65,
+        "atr14": 1.7
+      }
     }
   ],
   "equity_history": [
@@ -4808,6 +4818,11 @@
       "date": "2026-12-03T20:18:30.514275+00:00",
       "equity": 8957.47,
       "cash": 1013.36
+    },
+    {
+      "date": "2026-12-05T00:01:47.342974+00:00",
+      "equity": 9113.17,
+      "cash": 1376.32
     }
   ]
 }

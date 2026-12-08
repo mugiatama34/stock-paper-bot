@@ -62,8 +62,8 @@
     "CDW": {
       "qty": 4,
       "avg_price": 170.07000732421875,
-      "stop_price": 166.86951300699798,
-      "peak_price": 183.99000549316406,
+      "stop_price": 167.1085575652574,
+      "peak_price": 184.0399932861328,
       "sector": "Information Technology",
       "partial_taken": false
     },
@@ -78,16 +78,16 @@
     "ADP": {
       "qty": 1,
       "avg_price": 315.1600036621094,
-      "stop_price": 307.38856724330356,
-      "peak_price": 320.05999755859375,
+      "stop_price": 307.69000244140625,
+      "peak_price": 320.55999755859375,
       "sector": "Industrials",
       "partial_taken": false
     },
     "KHC": {
       "qty": 13,
       "avg_price": 25.350000381469727,
-      "stop_price": 24.003271920340403,
-      "peak_price": 25.540000915527344,
+      "stop_price": 24.116299202009827,
+      "peak_price": 25.68000030517578,
       "sector": "Consumer Staples",
       "partial_taken": false
     },
@@ -102,7 +102,7 @@
     "EXC": {
       "qty": 4,
       "avg_price": 46.148799896240234,
-      "stop_price": 44.83142852783203,
+      "stop_price": 44.84156908853954,
       "peak_price": 46.27000045776367,
       "sector": "Utilities",
       "partial_taken": false
@@ -118,8 +118,8 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 135.70677294049943,
-      "peak_price": 150.2899932861328,
+      "stop_price": 144.06285640171595,
+      "peak_price": 160.02000427246094,
       "sector": "Communication Services",
       "partial_taken": false
     }
@@ -3383,6 +3383,11 @@
     {
       "date": "2026-12-05T02:05:16.371266+00:00",
       "equity": NaN,
+      "cash": 1707.62
+    },
+    {
+      "date": "2026-12-08T05:46:07.939077+00:00",
+      "equity": 9575.35,
       "cash": 1707.62
     }
   ]

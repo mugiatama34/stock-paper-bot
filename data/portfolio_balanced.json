@@ -62,8 +62,8 @@
     "A": {
       "qty": 2,
       "avg_price": 177.3300018310547,
-      "stop_price": 173.74927629743303,
-      "peak_price": 184.3699951171875,
+      "stop_price": 174.37142072405135,
+      "peak_price": 184.9499969482422,
       "sector": "Health Care",
       "partial_taken": false
     },
@@ -86,7 +86,7 @@
     "AME": {
       "qty": 3,
       "avg_price": 236.08999633789062,
-      "stop_price": 231.26856776646204,
+      "stop_price": 231.31201110105445,
       "peak_price": 244.36000061035156,
       "sector": "Industrials",
       "partial_taken": false
@@ -102,8 +102,8 @@
     "AMT": {
       "qty": 2,
       "avg_price": 184.57000732421875,
-      "stop_price": 178.49427795410156,
-      "peak_price": 187.77999877929688,
+      "stop_price": 179.41998944963728,
+      "peak_price": 188.83999633789062,
       "sector": "Real Estate",
       "partial_taken": false
     },
@@ -118,7 +118,7 @@
     "CHD": {
       "qty": 2,
       "avg_price": 111.41999816894531,
-      "stop_price": 109.93962642124721,
+      "stop_price": 109.98142678397042,
       "peak_price": 114.2699966430664,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -134,16 +134,16 @@
     "FOX": {
       "qty": 2,
       "avg_price": 59.58000183105469,
-      "stop_price": 57.68400083269392,
-      "peak_price": 61.36000061035156,
+      "stop_price": 58.66900035313198,
+      "peak_price": 62.40999984741211,
       "sector": "Communication Services",
       "partial_taken": false
     },
     "FOXA": {
       "qty": 2,
       "avg_price": 66.83000183105469,
-      "stop_price": 64.26114164079938,
-      "peak_price": 68.50499725341797,
+      "stop_price": 65.4968615940639,
+      "peak_price": 69.80000305175781,
       "sector": "Communication Services",
       "partial_taken": false
     },
@@ -5919,6 +5919,11 @@
     {
       "date": "2026-12-05T02:05:16.449572+00:00",
       "equity": NaN,
+      "cash": 889.98
+    },
+    {
+      "date": "2026-12-08T05:46:08.032799+00:00",
+      "equity": 9405.95,
       "cash": 889.98
     }
   ]

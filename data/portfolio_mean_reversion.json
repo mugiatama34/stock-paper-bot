@@ -1,7 +1,7 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 1376.3159770965576,
+  "cash": 3982.5659313201904,
   "positions": {
     "GDDY": {
       "qty": 18,
@@ -14,17 +14,9 @@
     "HAS": {
       "qty": 15,
       "avg_price": 112.05999755859375,
-      "stop_price": 106.16141755143593,
-      "peak_price": 114.04000091552734,
+      "stop_price": 108.75857353210449,
+      "peak_price": 117.08000183105469,
       "sector": "Consumer Discretionary",
-      "partial_taken": false
-    },
-    "IQV": {
-      "qty": 4,
-      "avg_price": 259.30999755859375,
-      "stop_price": 242.06588908604212,
-      "peak_price": 265.17999267578125,
-      "sector": "Health Care",
       "partial_taken": false
     },
     "ELV": {
@@ -35,26 +27,10 @@
       "sector": "Health Care",
       "partial_taken": false
     },
-    "ACN": {
-      "qty": 3,
-      "avg_price": 231.1199951171875,
-      "stop_price": 229.6014360700335,
-      "peak_price": 256.6300048828125,
-      "sector": "Information Technology",
-      "partial_taken": false
-    },
-    "BR": {
-      "qty": 4,
-      "avg_price": 183.32000732421875,
-      "stop_price": 173.92320850917272,
-      "peak_price": 186.75,
-      "sector": "Industrials",
-      "partial_taken": false
-    },
     "PM": {
       "qty": 3,
       "avg_price": 184.52999877929688,
-      "stop_price": 177.73249544416154,
+      "stop_price": 178.32713862827845,
       "peak_price": 190.6199951171875,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -3926,6 +3902,60 @@
         "rsi14_prev": 45.65,
         "atr14": 1.7
       }
+    },
+    {
+      "date": "2026-12-09T02:51:48.701292+00:00",
+      "symbol": "IQV",
+      "action": "SELL",
+      "qty": 4,
+      "price": 266.06,
+      "pnl": 27.0,
+      "partial": false,
+      "sector": "Health Care",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=59.18, fiyat=266.06.",
+      "indicators": {
+        "price": 266.06,
+        "sma200": 216.77,
+        "rsi14": 59.18,
+        "rsi14_prev": 49.03,
+        "atr14": 9.31
+      }
+    },
+    {
+      "date": "2026-12-09T02:51:48.993147+00:00",
+      "symbol": "ACN",
+      "action": "SELL",
+      "qty": 3,
+      "price": 251.95,
+      "pnl": 62.49,
+      "partial": false,
+      "sector": "Information Technology",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=56.35, fiyat=251.95.",
+      "indicators": {
+        "price": 251.95,
+        "sma200": 188.37,
+        "rsi14": 56.35,
+        "rsi14_prev": 50.12,
+        "atr14": 11.4
+      }
+    },
+    {
+      "date": "2026-12-09T02:51:49.276586+00:00",
+      "symbol": "BR",
+      "action": "SELL",
+      "qty": 4,
+      "price": 196.54,
+      "pnl": 52.88,
+      "partial": false,
+      "sector": "Industrials",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=59.55, fiyat=196.54.",
+      "indicators": {
+        "price": 196.54,
+        "sma200": 164.23,
+        "rsi14": 59.55,
+        "rsi14_prev": 38.99,
+        "atr14": 5.42
+      }
     }
   ],
   "equity_history": [
@@ -4838,6 +4868,11 @@
       "date": "2026-12-08T06:33:23.718503+00:00",
       "equity": 9099.11,
       "cash": 1376.32
+    },
+    {
+      "date": "2026-12-09T02:51:49.556803+00:00",
+      "equity": 9195.6,
+      "cash": 3982.57
     }
   ]
 }

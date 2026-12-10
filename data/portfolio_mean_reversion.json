@@ -14,15 +14,15 @@
     "HAS": {
       "qty": 15,
       "avg_price": 112.05999755859375,
-      "stop_price": 108.75857353210449,
-      "peak_price": 117.08000183105469,
+      "stop_price": 111.55535479954311,
+      "peak_price": 120.19999694824219,
       "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "ELV": {
       "qty": 2,
       "avg_price": 382.4549865722656,
-      "stop_price": 350.87329601025044,
+      "stop_price": 355.24934080644766,
       "peak_price": 388.9599914550781,
       "sector": "Health Care",
       "partial_taken": false
@@ -4877,6 +4877,11 @@
     {
       "date": "2026-12-09T04:18:53.829589+00:00",
       "equity": 9195.6,
+      "cash": 3982.57
+    },
+    {
+      "date": "2026-12-10T07:04:00.423387+00:00",
+      "equity": 9289.8,
       "cash": 3982.57
     }
   ]

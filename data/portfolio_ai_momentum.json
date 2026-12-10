@@ -1,7 +1,7 @@
 {
   "strategy": "ai_momentum",
   "starting_cash": 10000.0,
-  "cash": 1946.9572010040283,
+  "cash": 2174.1972064971924,
   "positions": {
     "WBD": {
       "qty": 47,
@@ -23,7 +23,7 @@
       "qty": 1,
       "avg_price": 253.6199951171875,
       "stop_price": 280.47572326660156,
-      "peak_price": 301.6000061035156,
+      "peak_price": 302.1499938964844,
       "sector": "Health Care",
       "partial_taken": false
     },
@@ -54,7 +54,7 @@
     "CDW": {
       "qty": 4,
       "avg_price": 170.07000732421875,
-      "stop_price": 167.24038039397726,
+      "stop_price": 167.7265545198641,
       "peak_price": 184.1699981689453,
       "sector": "Information Technology",
       "partial_taken": false
@@ -70,8 +70,8 @@
     "ADP": {
       "qty": 1,
       "avg_price": 315.1600036621094,
-      "stop_price": 309.1528538295201,
-      "peak_price": 321.7099914550781,
+      "stop_price": 309.3200204031808,
+      "peak_price": 321.8900146484375,
       "sector": "Industrials",
       "partial_taken": false
     },
@@ -81,14 +81,6 @@
       "stop_price": 24.126903903594286,
       "peak_price": 25.68000030517578,
       "sector": "Consumer Staples",
-      "partial_taken": false
-    },
-    "PYPL": {
-      "qty": 4,
-      "avg_price": 59.15999984741211,
-      "stop_price": 57.091429574149,
-      "peak_price": 60.290000915527344,
-      "sector": "Financials",
       "partial_taken": false
     },
     "EXC": {
@@ -102,7 +94,7 @@
     "HON": {
       "qty": 1,
       "avg_price": 236.88999938964844,
-      "stop_price": 224.40999276297433,
+      "stop_price": 224.79284885951452,
       "peak_price": 238.22999572753906,
       "sector": "Industrials",
       "partial_taken": false
@@ -110,8 +102,8 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 159.87713950020927,
-      "peak_price": 178.38999938964844,
+      "stop_price": 162.80428968157088,
+      "peak_price": 182.07000732421875,
       "sector": "Communication Services",
       "partial_taken": false
     }
@@ -2488,6 +2480,20 @@
       "indicators": {
         "stop_price": 80.21
       }
+    },
+    {
+      "date": "2026-12-10T07:03:59.938780+00:00",
+      "symbol": "PYPL",
+      "action": "SELL",
+      "qty": 4,
+      "price": 56.81,
+      "pnl": -9.4,
+      "partial": false,
+      "sector": "Financials",
+      "reasoning": "\u0130zleyen stop tetiklendi (57.09), zirveden geri \u00e7ekilme.",
+      "indicators": {
+        "stop_price": 57.09
+      }
     }
   ],
   "equity_history": [
@@ -3410,6 +3416,11 @@
       "date": "2026-12-09T04:18:53.754271+00:00",
       "equity": 9643.54,
       "cash": 1946.96
+    },
+    {
+      "date": "2026-12-10T07:04:00.411836+00:00",
+      "equity": 9612.9,
+      "cash": 2174.2
     }
   ]
 }

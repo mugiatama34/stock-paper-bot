@@ -1,49 +1,8 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 3982.5659313201904,
-  "positions": {
-    "GDDY": {
-      "qty": 18,
-      "avg_price": 103.29000091552734,
-      "stop_price": 93.61321612766811,
-      "peak_price": 103.29000091552734,
-      "sector": "Information Technology",
-      "partial_taken": false
-    },
-    "HAS": {
-      "qty": 15,
-      "avg_price": 112.05999755859375,
-      "stop_price": 111.63928358895438,
-      "peak_price": 120.19999694824219,
-      "sector": "Consumer Discretionary",
-      "partial_taken": false
-    },
-    "ELV": {
-      "qty": 2,
-      "avg_price": 382.4549865722656,
-      "stop_price": 356.96316547956417,
-      "peak_price": 388.9599914550781,
-      "sector": "Health Care",
-      "partial_taken": false
-    },
-    "PM": {
-      "qty": 3,
-      "avg_price": 184.52999877929688,
-      "stop_price": 178.46642412458147,
-      "peak_price": 190.6199951171875,
-      "sector": "Consumer Staples",
-      "partial_taken": false
-    },
-    "DAL": {
-      "qty": 4,
-      "avg_price": 83.56990051269531,
-      "stop_price": 77.2358888898577,
-      "peak_price": 83.83999633789062,
-      "sector": "Industrials",
-      "partial_taken": false
-    }
-  },
+  "cash": 9236.67589378357,
+  "positions": {},
   "trades": [
     {
       "date": "2026-08-25T09:50:48.949605+00:00",
@@ -3956,6 +3915,96 @@
         "rsi14_prev": 38.99,
         "atr14": 5.42
       }
+    },
+    {
+      "date": "2026-12-12T08:55:55.882317+00:00",
+      "symbol": "GDDY",
+      "action": "SELL",
+      "qty": 18,
+      "price": 102.85,
+      "pnl": -7.92,
+      "partial": false,
+      "sector": "Information Technology",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=56.15, fiyat=102.85.",
+      "indicators": {
+        "price": 102.85,
+        "sma200": 93.43,
+        "rsi14": 56.15,
+        "rsi14_prev": 44.95,
+        "atr14": 4.68
+      }
+    },
+    {
+      "date": "2026-12-12T08:55:56.291235+00:00",
+      "symbol": "HAS",
+      "action": "SELL",
+      "qty": 15,
+      "price": 118.85,
+      "pnl": 101.85,
+      "partial": false,
+      "sector": "Consumer Discretionary",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=62.36, fiyat=118.85.",
+      "indicators": {
+        "price": 118.85,
+        "sma200": 94.41,
+        "rsi14": 62.36,
+        "rsi14_prev": 54.88,
+        "atr14": 3.34
+      }
+    },
+    {
+      "date": "2026-12-12T08:55:56.817453+00:00",
+      "symbol": "ELV",
+      "action": "SELL",
+      "qty": 2,
+      "price": 369.68,
+      "pnl": -25.55,
+      "partial": false,
+      "sector": "Health Care",
+      "reasoning": "Uzun vadeli trend (SMA200) k\u0131r\u0131ld\u0131, \u00e7\u0131k\u0131\u015f. RSI14=37.28, fiyat=369.68.",
+      "indicators": {
+        "price": 369.68,
+        "sma200": 377.49,
+        "rsi14": 37.28,
+        "rsi14_prev": 43.79,
+        "atr14": 12.41
+      }
+    },
+    {
+      "date": "2026-12-12T08:55:57.219114+00:00",
+      "symbol": "PM",
+      "action": "SELL",
+      "qty": 3,
+      "price": 179.46,
+      "pnl": -15.21,
+      "partial": false,
+      "sector": "Consumer Staples",
+      "reasoning": "Uzun vadeli trend (SMA200) k\u0131r\u0131ld\u0131, \u00e7\u0131k\u0131\u015f. RSI14=43.74, fiyat=179.46.",
+      "indicators": {
+        "price": 179.46,
+        "sma200": 181.67,
+        "rsi14": 43.74,
+        "rsi14_prev": 43.87,
+        "atr14": 4.66
+      }
+    },
+    {
+      "date": "2026-12-12T08:55:57.591164+00:00",
+      "symbol": "DAL",
+      "action": "SELL",
+      "qty": 4,
+      "price": 85.58,
+      "pnl": 8.04,
+      "partial": false,
+      "sector": "Industrials",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=60.72, fiyat=85.58.",
+      "indicators": {
+        "price": 85.58,
+        "sma200": 78.6,
+        "rsi14": 60.72,
+        "rsi14_prev": 43.65,
+        "atr14": 3.07
+      }
     }
   ],
   "equity_history": [
@@ -4898,6 +4947,11 @@
       "date": "2026-12-11T09:52:39.556209+00:00",
       "equity": 9155.15,
       "cash": 3982.57
+    },
+    {
+      "date": "2026-12-12T08:55:58.033518+00:00",
+      "equity": 9236.68,
+      "cash": 9236.68
     }
   ]
 }

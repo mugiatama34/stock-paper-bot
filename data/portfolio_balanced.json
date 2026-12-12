@@ -1,20 +1,12 @@
 {
   "strategy": "balanced",
   "starting_cash": 10000.0,
-  "cash": 7209.807273864746,
+  "cash": 7798.437278747559,
   "positions": {
-    "BBY": {
-      "qty": 4,
-      "avg_price": 98.4000015258789,
-      "stop_price": 98.4971444266183,
-      "peak_price": 105.61000061035156,
-      "sector": "Consumer Discretionary",
-      "partial_taken": false
-    },
     "A": {
       "qty": 2,
       "avg_price": 177.3300018310547,
-      "stop_price": 174.58856201171875,
+      "stop_price": 174.86713300432478,
       "peak_price": 184.9499969482422,
       "sector": "Health Care",
       "partial_taken": false
@@ -22,7 +14,7 @@
     "AMT": {
       "qty": 2,
       "avg_price": 184.57000732421875,
-      "stop_price": 182.1928449358259,
+      "stop_price": 182.3814195905413,
       "peak_price": 190.64999389648438,
       "sector": "Real Estate",
       "partial_taken": false
@@ -30,23 +22,15 @@
     "CHD": {
       "qty": 2,
       "avg_price": 111.41999816894531,
-      "stop_price": 110.24428340366909,
+      "stop_price": 110.31856863839286,
       "peak_price": 114.2699966430664,
       "sector": "Consumer Staples",
-      "partial_taken": false
-    },
-    "CVX": {
-      "qty": 1,
-      "avg_price": 211.99000549316406,
-      "stop_price": 209.9935804094587,
-      "peak_price": 217.47500610351562,
-      "sector": "Energy",
       "partial_taken": false
     },
     "FOX": {
       "qty": 1,
       "avg_price": 59.58000183105469,
-      "stop_price": 60.00899887084961,
+      "stop_price": 60.20042746407645,
       "peak_price": 63.72999954223633,
       "sector": "Communication Services",
       "partial_taken": true
@@ -54,7 +38,7 @@
     "FOXA": {
       "qty": 1,
       "avg_price": 66.83000183105469,
-      "stop_price": 66.68971306937081,
+      "stop_price": 66.88399832589286,
       "peak_price": 71.02999877929688,
       "sector": "Communication Services",
       "partial_taken": true
@@ -62,7 +46,7 @@
     "BF-B": {
       "qty": 9,
       "avg_price": 28.75,
-      "stop_price": 28.458669034772978,
+      "stop_price": 28.50911228538858,
       "peak_price": 30.450000762939453,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -5124,6 +5108,34 @@
         "atr14": 2.17,
         "volume_vs_avg20": 0.73
       }
+    },
+    {
+      "date": "2026-12-12T08:55:58.042102+00:00",
+      "symbol": "BBY",
+      "action": "SELL",
+      "qty": 4,
+      "price": 97.54,
+      "pnl": -3.44,
+      "partial": false,
+      "sector": "Consumer Discretionary",
+      "reasoning": "\u0130zleyen stop tetiklendi (98.50), zirveden geri \u00e7ekilme.",
+      "indicators": {
+        "stop_price": 98.5
+      }
+    },
+    {
+      "date": "2026-12-12T08:55:58.521865+00:00",
+      "symbol": "CVX",
+      "action": "SELL",
+      "qty": 1,
+      "price": 198.47,
+      "pnl": -13.52,
+      "partial": false,
+      "sector": "Energy",
+      "reasoning": "\u0130zleyen stop tetiklendi (209.99), zirveden geri \u00e7ekilme.",
+      "indicators": {
+        "stop_price": 209.99
+      }
     }
   ],
   "equity_history": [
@@ -6066,6 +6078,11 @@
       "date": "2026-12-11T09:52:39.570620+00:00",
       "equity": 9164.41,
       "cash": 7209.81
+    },
+    {
+      "date": "2026-12-12T08:55:58.927934+00:00",
+      "equity": 9145.5,
+      "cash": 7798.44
     }
   ]
 }

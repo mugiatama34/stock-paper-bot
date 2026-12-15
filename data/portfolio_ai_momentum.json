@@ -1,7 +1,7 @@
 {
   "strategy": "ai_momentum",
   "starting_cash": 10000.0,
-  "cash": 6007.807176589966,
+  "cash": 6320.91216468811,
   "positions": {
     "WBD": {
       "qty": 47,
@@ -22,23 +22,15 @@
     "PDD": {
       "qty": 13,
       "avg_price": 88.16000366210938,
-      "stop_price": 85.47142791748047,
+      "stop_price": 85.52479989188058,
       "peak_price": 91.5199966430664,
       "sector": "Consumer Discretionary",
-      "partial_taken": false
-    },
-    "KHC": {
-      "qty": 13,
-      "avg_price": 25.350000381469727,
-      "stop_price": 24.126903903594286,
-      "peak_price": 25.68000030517578,
-      "sector": "Consumer Staples",
       "partial_taken": false
     },
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 162.80428968157088,
+      "stop_price": 163.35286167689733,
       "peak_price": 182.07000732421875,
       "sector": "Communication Services",
       "partial_taken": false
@@ -2542,6 +2534,20 @@
       "indicators": {
         "stop_price": 225.75
       }
+    },
+    {
+      "date": "2026-12-15T14:49:21.418292+00:00",
+      "symbol": "KHC",
+      "action": "SELL",
+      "qty": 13,
+      "price": 24.08,
+      "pnl": -16.45,
+      "partial": false,
+      "sector": "Consumer Staples",
+      "reasoning": "\u0130zleyen stop tetiklendi (24.13), zirveden geri \u00e7ekilme.",
+      "indicators": {
+        "stop_price": 24.13
+      }
     }
   ],
   "equity_history": [
@@ -3499,6 +3505,11 @@
       "date": "2026-12-15T13:25:33.767844+00:00",
       "equity": 9373.57,
       "cash": 6007.81
+    },
+    {
+      "date": "2026-12-15T14:49:21.886486+00:00",
+      "equity": 9377.91,
+      "cash": 6320.91
     }
   ]
 }

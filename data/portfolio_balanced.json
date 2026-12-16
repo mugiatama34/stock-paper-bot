@@ -6,8 +6,8 @@
     "AMT": {
       "qty": 2,
       "avg_price": 184.57000732421875,
-      "stop_price": 183.3353511265346,
-      "peak_price": 190.76499938964844,
+      "stop_price": 187.79999651227678,
+      "peak_price": 195.61000061035156,
       "sector": "Real Estate",
       "partial_taken": false
     },
@@ -22,7 +22,7 @@
     "FOXA": {
       "qty": 1,
       "avg_price": 66.83000183105469,
-      "stop_price": 67.10642460414341,
+      "stop_price": 67.13942500523159,
       "peak_price": 71.02999877929688,
       "sector": "Communication Services",
       "partial_taken": true
@@ -6125,6 +6125,11 @@
     {
       "date": "2026-12-16T08:59:48.541427+00:00",
       "equity": NaN,
+      "cash": 8624.3
+    },
+    {
+      "date": "2026-12-16T23:30:14.124322+00:00",
+      "equity": 9146.17,
       "cash": 8624.3
     }
   ]

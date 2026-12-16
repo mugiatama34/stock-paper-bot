@@ -22,7 +22,7 @@
     "PDD": {
       "qty": 13,
       "avg_price": 88.16000366210938,
-      "stop_price": 85.52479989188058,
+      "stop_price": 85.65357099260602,
       "peak_price": 91.5199966430664,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -30,7 +30,7 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 163.35286167689733,
+      "stop_price": 164.1885768345424,
       "peak_price": 182.07000732421875,
       "sector": "Communication Services",
       "partial_taken": false
@@ -3519,6 +3519,11 @@
     {
       "date": "2026-12-16T08:59:48.525135+00:00",
       "equity": NaN,
+      "cash": 6320.91
+    },
+    {
+      "date": "2026-12-16T23:30:14.101277+00:00",
+      "equity": 9371.66,
       "cash": 6320.91
     }
   ]

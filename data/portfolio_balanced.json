@@ -1,20 +1,20 @@
 {
   "strategy": "balanced",
   "starting_cash": 10000.0,
-  "cash": 8624.297267913818,
+  "cash": 8822.557262420654,
   "positions": {
     "AMT": {
-      "qty": 2,
+      "qty": 1,
       "avg_price": 184.57000732421875,
-      "stop_price": 188.25214494977678,
-      "peak_price": 196.1300048828125,
+      "stop_price": 190.4314204624721,
+      "peak_price": 198.25999450683594,
       "sector": "Real Estate",
-      "partial_taken": false
+      "partial_taken": true
     },
     "FOX": {
       "qty": 1,
       "avg_price": 59.58000183105469,
-      "stop_price": 60.392856052943635,
+      "stop_price": 60.42999921526228,
       "peak_price": 63.72999954223633,
       "sector": "Communication Services",
       "partial_taken": true
@@ -22,7 +22,7 @@
     "FOXA": {
       "qty": 1,
       "avg_price": 66.83000183105469,
-      "stop_price": 67.13942500523159,
+      "stop_price": 67.23156847272601,
       "peak_price": 71.02999877929688,
       "sector": "Communication Services",
       "partial_taken": true
@@ -5154,6 +5154,24 @@
       "indicators": {
         "stop_price": 28.68
       }
+    },
+    {
+      "date": "2026-12-18T21:16:26.311864+00:00",
+      "symbol": "AMT",
+      "action": "SELL",
+      "qty": 1,
+      "price": 198.26,
+      "pnl": 13.69,
+      "partial": true,
+      "sector": "Real Estate",
+      "reasoning": "RSI a\u015f\u0131r\u0131 al\u0131mda (72.72 > 70): pozisyonun yar\u0131s\u0131 sat\u0131larak k\u00e2r kilitlendi, kalan yar\u0131 izleyen stop ile s\u00fcr\u00fcyor.",
+      "indicators": {
+        "price": 198.26,
+        "sma200": 176.22,
+        "rsi14": 72.72,
+        "atr14": 3.91,
+        "volume_vs_avg20": 1.71
+      }
     }
   ],
   "equity_history": [
@@ -6146,6 +6164,11 @@
       "date": "2026-12-17T23:04:50.914743+00:00",
       "equity": 9145.99,
       "cash": 8624.3
+    },
+    {
+      "date": "2026-12-18T21:16:26.687898+00:00",
+      "equity": 9150.39,
+      "cash": 8822.56
     }
   ]
 }

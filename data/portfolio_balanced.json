@@ -6,24 +6,24 @@
     "AMT": {
       "qty": 1,
       "avg_price": 184.57000732421875,
-      "stop_price": 191.62357657296317,
-      "peak_price": 199.07000732421875,
+      "stop_price": 193.0471474783761,
+      "peak_price": 200.66000366210938,
       "sector": "Real Estate",
       "partial_taken": true
     },
     "FOX": {
       "qty": 1,
       "avg_price": 59.58000183105469,
-      "stop_price": 60.71499742780413,
-      "peak_price": 64.12999725341797,
+      "stop_price": 61.948573521205354,
+      "peak_price": 65.37000274658203,
       "sector": "Communication Services",
       "partial_taken": true
     },
     "FOXA": {
       "qty": 1,
       "avg_price": 66.83000183105469,
-      "stop_price": 67.69942801339286,
-      "peak_price": 71.76000213623047,
+      "stop_price": 69.07942744663784,
+      "peak_price": 73.11000061035156,
       "sector": "Communication Services",
       "partial_taken": true
     }
@@ -6183,6 +6183,11 @@
     {
       "date": "2026-12-22T01:53:15.011611+00:00",
       "equity": NaN,
+      "cash": 8822.56
+    },
+    {
+      "date": "2026-12-22T22:18:18.927113+00:00",
+      "equity": 9161.7,
       "cash": 8822.56
     }
   ]

@@ -70,7 +70,7 @@
     "AMZN": {
       "qty": 3,
       "avg_price": 273.239990234375,
-      "stop_price": 259.7328556605748,
+      "stop_price": 259.73714120047435,
       "peak_price": 273.239990234375,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -3729,6 +3729,11 @@
     },
     {
       "date": "2026-12-23T22:02:58.245247+00:00",
+      "equity": 9423.81,
+      "cash": 2012.67
+    },
+    {
+      "date": "2026-12-23T23:51:52.587055+00:00",
       "equity": 9423.81,
       "cash": 2012.67
     }

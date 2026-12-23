@@ -1,7 +1,7 @@
 {
   "strategy": "ai_momentum",
   "starting_cash": 10000.0,
-  "cash": 6320.91216468811,
+  "cash": 2012.6721591949463,
   "positions": {
     "WBD": {
       "qty": 47,
@@ -33,6 +33,54 @@
       "stop_price": 165.32398986816406,
       "peak_price": 183.91000366210938,
       "sector": "Communication Services",
+      "partial_taken": false
+    },
+    "FTNT": {
+      "qty": 5,
+      "avg_price": 199.41000366210938,
+      "stop_price": 175.8511919294085,
+      "peak_price": 199.41000366210938,
+      "sector": "Information Technology",
+      "partial_taken": false
+    },
+    "PANW": {
+      "qty": 1,
+      "avg_price": 496.6000061035156,
+      "stop_price": 443.0171465192522,
+      "peak_price": 496.6000061035156,
+      "sector": "Information Technology",
+      "partial_taken": false
+    },
+    "AXON": {
+      "qty": 2,
+      "avg_price": 423.92999267578125,
+      "stop_price": 380.4264133998326,
+      "peak_price": 423.92999267578125,
+      "sector": "Industrials",
+      "partial_taken": false
+    },
+    "MRNA": {
+      "qty": 2,
+      "avg_price": 252.1199951171875,
+      "stop_price": 213.39556448800224,
+      "peak_price": 252.1199951171875,
+      "sector": "Health Care",
+      "partial_taken": false
+    },
+    "AMZN": {
+      "qty": 3,
+      "avg_price": 273.239990234375,
+      "stop_price": 259.7328556605748,
+      "peak_price": 273.239990234375,
+      "sector": "Consumer Discretionary",
+      "partial_taken": false
+    },
+    "CPRT": {
+      "qty": 19,
+      "avg_price": 33.83000183105469,
+      "stop_price": 31.557858875819615,
+      "peak_price": 33.83000183105469,
+      "sector": "Industrials",
       "partial_taken": false
     }
   },
@@ -2548,6 +2596,114 @@
       "indicators": {
         "stop_price": 24.13
       }
+    },
+    {
+      "date": "2026-12-23T22:02:56.377848+00:00",
+      "symbol": "FTNT",
+      "action": "BUY",
+      "qty": 5,
+      "price": 199.41,
+      "stop_price": 175.85,
+      "sector": "Information Technology",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (166.94) ve SMA50 (155.49) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %50.1 g\u00fc\u00e7l\u00fc, RSI=74.07 (<75, tepe de\u011fil). \u0130zleyen stop: 175.85 (2xATR).",
+      "indicators": {
+        "price": 199.41,
+        "sma20": 166.94,
+        "sma50": 155.49,
+        "rsi14": 74.07,
+        "atr14": 11.78,
+        "relative_strength_20d": 0.5009
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:56.663674+00:00",
+      "symbol": "PANW",
+      "action": "BUY",
+      "qty": 1,
+      "price": 496.6,
+      "stop_price": 443.02,
+      "sector": "Information Technology",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (437.0) ve SMA50 (385.32) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %38.5 g\u00fc\u00e7l\u00fc, RSI=73.2 (<75, tepe de\u011fil). \u0130zleyen stop: 443.02 (2xATR).",
+      "indicators": {
+        "price": 496.6,
+        "sma20": 437.0,
+        "sma50": 385.32,
+        "rsi14": 73.2,
+        "atr14": 26.79,
+        "relative_strength_20d": 0.385
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:56.968427+00:00",
+      "symbol": "AXON",
+      "action": "BUY",
+      "qty": 2,
+      "price": 423.93,
+      "stop_price": 380.43,
+      "sector": "Industrials",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (384.7) ve SMA50 (375.86) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %35.8 g\u00fc\u00e7l\u00fc, RSI=70.6 (<75, tepe de\u011fil). \u0130zleyen stop: 380.43 (2xATR).",
+      "indicators": {
+        "price": 423.93,
+        "sma20": 384.7,
+        "sma50": 375.86,
+        "rsi14": 70.6,
+        "atr14": 21.75,
+        "relative_strength_20d": 0.358
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:57.250248+00:00",
+      "symbol": "MRNA",
+      "action": "BUY",
+      "qty": 2,
+      "price": 252.12,
+      "stop_price": 213.4,
+      "sector": "Health Care",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (239.88) ve SMA50 (230.59) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %16.9 g\u00fc\u00e7l\u00fc, RSI=49.71 (<75, tepe de\u011fil). \u0130zleyen stop: 213.40 (2xATR).",
+      "indicators": {
+        "price": 252.12,
+        "sma20": 239.88,
+        "sma50": 230.59,
+        "rsi14": 49.71,
+        "atr14": 19.36,
+        "relative_strength_20d": 0.1687
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:57.662503+00:00",
+      "symbol": "AMZN",
+      "action": "BUY",
+      "qty": 3,
+      "price": 273.24,
+      "stop_price": 259.73,
+      "sector": "Consumer Discretionary",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (257.17) ve SMA50 (257.01) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %5.0 g\u00fc\u00e7l\u00fc, RSI=60.41 (<75, tepe de\u011fil). \u0130zleyen stop: 259.73 (2xATR).",
+      "indicators": {
+        "price": 273.24,
+        "sma20": 257.17,
+        "sma50": 257.01,
+        "rsi14": 60.41,
+        "atr14": 6.75,
+        "relative_strength_20d": 0.0498
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:57.953562+00:00",
+      "symbol": "CPRT",
+      "action": "BUY",
+      "qty": 19,
+      "price": 33.83,
+      "stop_price": 31.56,
+      "sector": "Industrials",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (31.5) ve SMA50 (30.71) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %5.0 g\u00fc\u00e7l\u00fc, RSI=73.14 (<75, tepe de\u011fil). \u0130zleyen stop: 31.56 (2xATR).",
+      "indicators": {
+        "price": 33.83,
+        "sma20": 31.5,
+        "sma50": 30.71,
+        "rsi14": 73.14,
+        "atr14": 1.14,
+        "relative_strength_20d": 0.0498
+      }
     }
   ],
   "equity_history": [
@@ -3570,6 +3726,11 @@
       "date": "2026-12-22T23:58:08.919685+00:00",
       "equity": 9410.73,
       "cash": 6320.91
+    },
+    {
+      "date": "2026-12-23T22:02:58.245247+00:00",
+      "equity": 9423.81,
+      "cash": 2012.67
     }
   ]
 }

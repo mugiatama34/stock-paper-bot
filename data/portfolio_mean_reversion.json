@@ -1,8 +1,113 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 9236.67589378357,
-  "positions": {},
+  "cash": 436.57591819763184,
+  "positions": {
+    "GILD": {
+      "qty": 14,
+      "avg_price": 161.97000122070312,
+      "stop_price": 151.26648376120906,
+      "peak_price": 161.97000122070312,
+      "sector": "Health Care",
+      "partial_taken": false
+    },
+    "AIZ": {
+      "qty": 5,
+      "avg_price": 303.7799987792969,
+      "stop_price": 288.3315519390502,
+      "peak_price": 303.7799987792969,
+      "sector": "Financials",
+      "partial_taken": false
+    },
+    "UNP": {
+      "qty": 4,
+      "avg_price": 288.8999938964844,
+      "stop_price": 274.4474448176301,
+      "peak_price": 288.8999938964844,
+      "sector": "Industrials",
+      "partial_taken": false
+    },
+    "TSCO": {
+      "qty": 27,
+      "avg_price": 35.36000061035156,
+      "stop_price": 32.26714147840227,
+      "peak_price": 35.36000061035156,
+      "sector": "Consumer Discretionary",
+      "partial_taken": false
+    },
+    "WMT": {
+      "qty": 6,
+      "avg_price": 123.3499984741211,
+      "stop_price": 117.46743742895086,
+      "peak_price": 123.3499984741211,
+      "sector": "Consumer Staples",
+      "partial_taken": false
+    },
+    "AEE": {
+      "qty": 5,
+      "avg_price": 108.5999984741211,
+      "stop_price": 103.59364146102916,
+      "peak_price": 108.5999984741211,
+      "sector": "Utilities",
+      "partial_taken": false
+    },
+    "DUK": {
+      "qty": 4,
+      "avg_price": 127.58999633789062,
+      "stop_price": 123.0051770891462,
+      "peak_price": 127.58999633789062,
+      "sector": "Utilities",
+      "partial_taken": false
+    },
+    "SPG": {
+      "qty": 1,
+      "avg_price": 222.3800048828125,
+      "stop_price": 212.51766358671097,
+      "peak_price": 222.3800048828125,
+      "sector": "Real Estate",
+      "partial_taken": false
+    },
+    "GEHC": {
+      "qty": 4,
+      "avg_price": 79.05999755859375,
+      "stop_price": 74.02839006696429,
+      "peak_price": 79.05999755859375,
+      "sector": "Health Care",
+      "partial_taken": false
+    },
+    "ACGL": {
+      "qty": 2,
+      "avg_price": 102.37000274658203,
+      "stop_price": 97.45928982325962,
+      "peak_price": 102.37000274658203,
+      "sector": "Financials",
+      "partial_taken": false
+    },
+    "PPG": {
+      "qty": 1,
+      "avg_price": 116.04000091552734,
+      "stop_price": 107.83553804670062,
+      "peak_price": 116.04000091552734,
+      "sector": "Materials",
+      "partial_taken": false
+    },
+    "BALL": {
+      "qty": 2,
+      "avg_price": 63.97999954223633,
+      "stop_price": 60.14607007162912,
+      "peak_price": 63.97999954223633,
+      "sector": "Materials",
+      "partial_taken": false
+    },
+    "AOS": {
+      "qty": 2,
+      "avg_price": 61.2400016784668,
+      "stop_price": 56.97750391278948,
+      "peak_price": 61.2400016784668,
+      "sector": "Industrials",
+      "partial_taken": false
+    }
+  },
   "trades": [
     {
       "date": "2026-08-25T09:50:48.949605+00:00",
@@ -4005,6 +4110,227 @@
         "rsi14_prev": 43.65,
         "atr14": 3.07
       }
+    },
+    {
+      "date": "2026-12-23T22:02:58.964831+00:00",
+      "symbol": "GILD",
+      "action": "BUY",
+      "qty": 14,
+      "price": 161.97,
+      "stop_price": 151.27,
+      "sector": "Health Care",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 19.96 \u2192 34.15 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=142.69) \u00fczerinde. \u0130zleyen stop: 151.27.",
+      "indicators": {
+        "price": 161.97,
+        "sma200": 142.69,
+        "rsi14": 34.15,
+        "rsi14_prev": 19.96,
+        "atr14": 4.28
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:59.243844+00:00",
+      "symbol": "AIZ",
+      "action": "BUY",
+      "qty": 5,
+      "price": 303.78,
+      "stop_price": 288.33,
+      "sector": "Financials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 25.59 \u2192 34.87 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=267.73) \u00fczerinde. \u0130zleyen stop: 288.33.",
+      "indicators": {
+        "price": 303.78,
+        "sma200": 267.73,
+        "rsi14": 34.87,
+        "rsi14_prev": 25.59,
+        "atr14": 6.18
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:59.577720+00:00",
+      "symbol": "UNP",
+      "action": "BUY",
+      "qty": 4,
+      "price": 288.9,
+      "stop_price": 274.45,
+      "sector": "Industrials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 27.63 \u2192 35.93 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=276.02) \u00fczerinde. \u0130zleyen stop: 274.45.",
+      "indicators": {
+        "price": 288.9,
+        "sma200": 276.02,
+        "rsi14": 35.93,
+        "rsi14_prev": 27.63,
+        "atr14": 5.78
+      }
+    },
+    {
+      "date": "2026-12-23T22:02:59.884083+00:00",
+      "symbol": "TSCO",
+      "action": "BUY",
+      "qty": 27,
+      "price": 35.36,
+      "stop_price": 32.27,
+      "sector": "Consumer Discretionary",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 28.03 \u2192 36.55 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=34.78) \u00fczerinde. \u0130zleyen stop: 32.27.",
+      "indicators": {
+        "price": 35.36,
+        "sma200": 34.78,
+        "rsi14": 36.55,
+        "rsi14_prev": 28.03,
+        "atr14": 1.24
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:00.165096+00:00",
+      "symbol": "WMT",
+      "action": "BUY",
+      "qty": 6,
+      "price": 123.35,
+      "stop_price": 117.47,
+      "sector": "Consumer Staples",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 28.68 \u2192 38.94 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=118.38) \u00fczerinde. \u0130zleyen stop: 117.47.",
+      "indicators": {
+        "price": 123.35,
+        "sma200": 118.38,
+        "rsi14": 38.94,
+        "rsi14_prev": 28.68,
+        "atr14": 2.35
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:00.475024+00:00",
+      "symbol": "AEE",
+      "action": "BUY",
+      "qty": 5,
+      "price": 108.6,
+      "stop_price": 103.59,
+      "sector": "Utilities",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 28.96 \u2192 32.14 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=107.73) \u00fczerinde. \u0130zleyen stop: 103.59.",
+      "indicators": {
+        "price": 108.6,
+        "sma200": 107.73,
+        "rsi14": 32.14,
+        "rsi14_prev": 28.96,
+        "atr14": 2.0
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:00.763762+00:00",
+      "symbol": "DUK",
+      "action": "BUY",
+      "qty": 4,
+      "price": 127.59,
+      "stop_price": 123.01,
+      "sector": "Utilities",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 29.49 \u2192 35.45 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=123.38) \u00fczerinde. \u0130zleyen stop: 123.01.",
+      "indicators": {
+        "price": 127.59,
+        "sma200": 123.38,
+        "rsi14": 35.45,
+        "rsi14_prev": 29.49,
+        "atr14": 1.83
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:01.046961+00:00",
+      "symbol": "SPG",
+      "action": "BUY",
+      "qty": 1,
+      "price": 222.38,
+      "stop_price": 212.52,
+      "sector": "Real Estate",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 29.91 \u2192 39.07 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=207.98) \u00fczerinde. \u0130zleyen stop: 212.52.",
+      "indicators": {
+        "price": 222.38,
+        "sma200": 207.98,
+        "rsi14": 39.07,
+        "rsi14_prev": 29.91,
+        "atr14": 3.94
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:01.331703+00:00",
+      "symbol": "GEHC",
+      "action": "BUY",
+      "qty": 4,
+      "price": 79.06,
+      "stop_price": 74.03,
+      "sector": "Health Care",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 30.25 \u2192 36.55 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=69.93) \u00fczerinde. \u0130zleyen stop: 74.03.",
+      "indicators": {
+        "price": 79.06,
+        "sma200": 69.93,
+        "rsi14": 36.55,
+        "rsi14_prev": 30.25,
+        "atr14": 2.01
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:01.607421+00:00",
+      "symbol": "ACGL",
+      "action": "BUY",
+      "qty": 2,
+      "price": 102.37,
+      "stop_price": 97.46,
+      "sector": "Financials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 30.42 \u2192 35.53 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=98.45) \u00fczerinde. \u0130zleyen stop: 97.46.",
+      "indicators": {
+        "price": 102.37,
+        "sma200": 98.45,
+        "rsi14": 35.53,
+        "rsi14_prev": 30.42,
+        "atr14": 1.96
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:01.899763+00:00",
+      "symbol": "PPG",
+      "action": "BUY",
+      "qty": 1,
+      "price": 116.04,
+      "stop_price": 107.84,
+      "sector": "Materials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 30.82 \u2192 33.74 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=111.66) \u00fczerinde. \u0130zleyen stop: 107.84.",
+      "indicators": {
+        "price": 116.04,
+        "sma200": 111.66,
+        "rsi14": 33.74,
+        "rsi14_prev": 30.82,
+        "atr14": 3.28
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:02.179008+00:00",
+      "symbol": "BALL",
+      "action": "BUY",
+      "qty": 2,
+      "price": 63.98,
+      "stop_price": 60.15,
+      "sector": "Materials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 31.07 \u2192 37.41 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=61.01) \u00fczerinde. \u0130zleyen stop: 60.15.",
+      "indicators": {
+        "price": 63.98,
+        "sma200": 61.01,
+        "rsi14": 37.41,
+        "rsi14_prev": 31.07,
+        "atr14": 1.53
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:02.468649+00:00",
+      "symbol": "AOS",
+      "action": "BUY",
+      "qty": 2,
+      "price": 61.24,
+      "stop_price": 56.98,
+      "sector": "Industrials",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 31.75 \u2192 35.97 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=60.88) \u00fczerinde. \u0130zleyen stop: 56.98.",
+      "indicators": {
+        "price": 61.24,
+        "sma200": 60.88,
+        "rsi14": 35.97,
+        "rsi14_prev": 31.75,
+        "atr14": 1.7
+      }
     }
   ],
   "equity_history": [
@@ -5027,6 +5353,11 @@
       "date": "2026-12-22T23:58:08.924305+00:00",
       "equity": 9236.68,
       "cash": 9236.68
+    },
+    {
+      "date": "2026-12-23T22:03:02.752551+00:00",
+      "equity": 9236.68,
+      "cash": 436.58
     }
   ]
 }

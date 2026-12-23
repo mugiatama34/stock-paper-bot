@@ -1,13 +1,13 @@
 {
   "strategy": "balanced",
   "starting_cash": 10000.0,
-  "cash": 8822.557262420654,
+  "cash": 5222.58727645874,
   "positions": {
     "AMT": {
       "qty": 1,
       "avg_price": 184.57000732421875,
-      "stop_price": 193.0471474783761,
-      "peak_price": 200.66000366210938,
+      "stop_price": 193.4728502546038,
+      "peak_price": 201.17999267578125,
       "sector": "Real Estate",
       "partial_taken": true
     },
@@ -26,6 +26,22 @@
       "peak_price": 73.11000061035156,
       "sector": "Communication Services",
       "partial_taken": true
+    },
+    "CNC": {
+      "qty": 34,
+      "avg_price": 63.93000030517578,
+      "stop_price": 58.96571513584682,
+      "peak_price": 63.93000030517578,
+      "sector": "Health Care",
+      "partial_taken": false
+    },
+    "GWW": {
+      "qty": 1,
+      "avg_price": 1426.3499755859375,
+      "stop_price": 1366.8786097935267,
+      "peak_price": 1426.3499755859375,
+      "sector": "Industrials",
+      "partial_taken": false
     }
   },
   "trades": [
@@ -5172,6 +5188,40 @@
         "atr14": 3.91,
         "volume_vs_avg20": 1.71
       }
+    },
+    {
+      "date": "2026-12-23T22:03:03.519681+00:00",
+      "symbol": "CNC",
+      "action": "BUY",
+      "qty": 34,
+      "price": 63.93,
+      "stop_price": 58.97,
+      "sector": "Health Care",
+      "reasoning": "Dengeli giri\u015f: uzun vadeli trend sa\u011flam (SMA200=59.5), RSI14=48.02 n\u00f6tr b\u00f6lgede, hacim ortalaman\u0131n 1.08x \u00fczerinde. \u0130zleyen stop: 58.97.",
+      "indicators": {
+        "price": 63.93,
+        "sma200": 59.5,
+        "rsi14": 48.02,
+        "atr14": 2.48,
+        "volume_vs_avg20": 1.08
+      }
+    },
+    {
+      "date": "2026-12-23T22:03:03.811018+00:00",
+      "symbol": "GWW",
+      "action": "BUY",
+      "qty": 1,
+      "price": 1426.35,
+      "stop_price": 1366.88,
+      "sector": "Industrials",
+      "reasoning": "Dengeli giri\u015f: uzun vadeli trend sa\u011flam (SMA200=1290.22), RSI14=44.55 n\u00f6tr b\u00f6lgede, hacim ortalaman\u0131n 1.36x \u00fczerinde. \u0130zleyen stop: 1366.88.",
+      "indicators": {
+        "price": 1426.35,
+        "sma200": 1290.22,
+        "rsi14": 44.55,
+        "atr14": 29.74,
+        "volume_vs_avg20": 1.36
+      }
     }
   ],
   "equity_history": [
@@ -6194,6 +6244,11 @@
       "date": "2026-12-22T23:58:08.935893+00:00",
       "equity": 9161.7,
       "cash": 8822.56
+    },
+    {
+      "date": "2026-12-23T22:03:04.087889+00:00",
+      "equity": 9161.56,
+      "cash": 5222.59
     }
   ]
 }

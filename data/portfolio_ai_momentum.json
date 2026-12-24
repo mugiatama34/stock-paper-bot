@@ -14,15 +14,15 @@
     "BIIB": {
       "qty": 1,
       "avg_price": 253.6199951171875,
-      "stop_price": 280.47572326660156,
-      "peak_price": 302.1499938964844,
+      "stop_price": 288.4202226911272,
+      "peak_price": 304.42999267578125,
       "sector": "Health Care",
       "partial_taken": false
     },
     "PDD": {
       "qty": 13,
       "avg_price": 88.16000366210938,
-      "stop_price": 86.04285757882255,
+      "stop_price": 86.0971429007394,
       "peak_price": 91.5199966430664,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -30,39 +30,39 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 165.32398986816406,
-      "peak_price": 183.91000366210938,
+      "stop_price": 165.50143432617188,
+      "peak_price": 184.47000122070312,
       "sector": "Communication Services",
       "partial_taken": false
     },
     "FTNT": {
       "qty": 5,
       "avg_price": 199.41000366210938,
-      "stop_price": 175.8511919294085,
-      "peak_price": 199.41000366210938,
+      "stop_price": 182.59495980398995,
+      "peak_price": 202.13999938964844,
       "sector": "Information Technology",
       "partial_taken": false
     },
     "PANW": {
       "qty": 1,
       "avg_price": 496.6000061035156,
-      "stop_price": 443.0171465192522,
-      "peak_price": 496.6000061035156,
+      "stop_price": 456.7157287597656,
+      "peak_price": 500.95001220703125,
       "sector": "Information Technology",
       "partial_taken": false
     },
     "AXON": {
       "qty": 2,
       "avg_price": 423.92999267578125,
-      "stop_price": 380.4264133998326,
-      "peak_price": 423.92999267578125,
+      "stop_price": 397.41856166294644,
+      "peak_price": 440.5299987792969,
       "sector": "Industrials",
       "partial_taken": false
     },
     "MRNA": {
       "qty": 2,
       "avg_price": 252.1199951171875,
-      "stop_price": 213.39556448800224,
+      "stop_price": 215.10713631766183,
       "peak_price": 252.1199951171875,
       "sector": "Health Care",
       "partial_taken": false
@@ -70,16 +70,16 @@
     "AMZN": {
       "qty": 3,
       "avg_price": 273.239990234375,
-      "stop_price": 259.73714120047435,
-      "peak_price": 273.239990234375,
+      "stop_price": 261.9585745675223,
+      "peak_price": 274.2099914550781,
       "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "CPRT": {
       "qty": 19,
       "avg_price": 33.83000183105469,
-      "stop_price": 31.557858875819615,
-      "peak_price": 33.83000183105469,
+      "stop_price": 32.200713293892996,
+      "peak_price": 34.13999938964844,
       "sector": "Industrials",
       "partial_taken": false
     }
@@ -3735,6 +3735,11 @@
     {
       "date": "2026-12-23T23:51:52.587055+00:00",
       "equity": 9423.81,
+      "cash": 2012.67
+    },
+    {
+      "date": "2026-12-24T22:07:04.534329+00:00",
+      "equity": 9493.63,
       "cash": 2012.67
     }
   ]

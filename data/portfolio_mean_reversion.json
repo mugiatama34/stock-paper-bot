@@ -1,110 +1,118 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 436.57591819763184,
+  "cash": 330.7359218597412,
   "positions": {
     "GILD": {
       "qty": 14,
       "avg_price": 161.97000122070312,
-      "stop_price": 151.26648376120906,
-      "peak_price": 161.97000122070312,
+      "stop_price": 153.39979102272267,
+      "peak_price": 163.3300018310547,
       "sector": "Health Care",
       "partial_taken": false
     },
     "AIZ": {
       "qty": 5,
       "avg_price": 303.7799987792969,
-      "stop_price": 288.3315519390502,
-      "peak_price": 303.7799987792969,
+      "stop_price": 291.1847414289202,
+      "peak_price": 305.4100036621094,
       "sector": "Financials",
       "partial_taken": false
     },
     "UNP": {
       "qty": 4,
       "avg_price": 288.8999938964844,
-      "stop_price": 274.4474448176301,
-      "peak_price": 288.8999938964844,
+      "stop_price": 276.46608189174106,
+      "peak_price": 290.1000061035156,
       "sector": "Industrials",
       "partial_taken": false
     },
     "TSCO": {
       "qty": 27,
       "avg_price": 35.36000061035156,
-      "stop_price": 32.26714147840227,
-      "peak_price": 35.36000061035156,
+      "stop_price": 33.488926206316265,
+      "peak_price": 36.529998779296875,
       "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "WMT": {
       "qty": 6,
       "avg_price": 123.3499984741211,
-      "stop_price": 117.46743742895086,
-      "peak_price": 123.3499984741211,
+      "stop_price": 119.11932286186935,
+      "peak_price": 124.70999908447266,
       "sector": "Consumer Staples",
       "partial_taken": false
     },
     "AEE": {
       "qty": 5,
       "avg_price": 108.5999984741211,
-      "stop_price": 103.59364146102916,
-      "peak_price": 108.5999984741211,
+      "stop_price": 105.08941559576603,
+      "peak_price": 109.7300033569336,
       "sector": "Utilities",
       "partial_taken": false
     },
     "DUK": {
       "qty": 4,
       "avg_price": 127.58999633789062,
-      "stop_price": 123.0051770891462,
-      "peak_price": 127.58999633789062,
+      "stop_price": 124.76857021876744,
+      "peak_price": 129.13999938964844,
       "sector": "Utilities",
       "partial_taken": false
     },
     "SPG": {
       "qty": 1,
       "avg_price": 222.3800048828125,
-      "stop_price": 212.51766358671097,
-      "peak_price": 222.3800048828125,
+      "stop_price": 214.27580961234307,
+      "peak_price": 223.6199951171875,
       "sector": "Real Estate",
       "partial_taken": false
     },
     "GEHC": {
       "qty": 4,
       "avg_price": 79.05999755859375,
-      "stop_price": 74.02839006696429,
-      "peak_price": 79.05999755859375,
+      "stop_price": 75.19785581316266,
+      "peak_price": 79.62999725341797,
       "sector": "Health Care",
       "partial_taken": false
     },
     "ACGL": {
       "qty": 2,
       "avg_price": 102.37000274658203,
-      "stop_price": 97.45928982325962,
-      "peak_price": 102.37000274658203,
+      "stop_price": 99.09678786141532,
+      "peak_price": 103.31999969482422,
       "sector": "Financials",
       "partial_taken": false
     },
     "PPG": {
       "qty": 1,
       "avg_price": 116.04000091552734,
-      "stop_price": 107.83553804670062,
-      "peak_price": 116.04000091552734,
+      "stop_price": 109.12821742466518,
+      "peak_price": 116.9800033569336,
       "sector": "Materials",
       "partial_taken": false
     },
     "BALL": {
       "qty": 2,
       "avg_price": 63.97999954223633,
-      "stop_price": 60.14607007162912,
-      "peak_price": 63.97999954223633,
+      "stop_price": 61.06035695757185,
+      "peak_price": 64.77999877929688,
       "sector": "Materials",
       "partial_taken": false
     },
     "AOS": {
       "qty": 2,
       "avg_price": 61.2400016784668,
-      "stop_price": 56.97750391278948,
-      "peak_price": 61.2400016784668,
+      "stop_price": 57.919107573372976,
+      "peak_price": 61.63999938964844,
       "sector": "Industrials",
+      "partial_taken": false
+    },
+    "CLX": {
+      "qty": 1,
+      "avg_price": 105.83999633789062,
+      "stop_price": 98.59535217285156,
+      "peak_price": 105.83999633789062,
+      "sector": "Consumer Staples",
       "partial_taken": false
     }
   },
@@ -4331,6 +4339,23 @@
         "rsi14_prev": 31.75,
         "atr14": 1.7
       }
+    },
+    {
+      "date": "2026-12-24T22:07:05.112439+00:00",
+      "symbol": "CLX",
+      "action": "BUY",
+      "qty": 1,
+      "price": 105.84,
+      "stop_price": 98.6,
+      "sector": "Consumer Staples",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 27.06 \u2192 32.38 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=95.88) \u00fczerinde. \u0130zleyen stop: 98.60.",
+      "indicators": {
+        "price": 105.84,
+        "sma200": 95.88,
+        "rsi14": 32.38,
+        "rsi14_prev": 27.06,
+        "atr14": 2.9
+      }
     }
   ],
   "equity_history": [
@@ -5363,6 +5388,11 @@
       "date": "2026-12-23T23:51:53.328244+00:00",
       "equity": 9236.68,
       "cash": 436.58
+    },
+    {
+      "date": "2026-12-24T22:07:05.608260+00:00",
+      "equity": 9329.03,
+      "cash": 330.74
     }
   ]
 }

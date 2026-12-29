@@ -1,7 +1,7 @@
 {
   "strategy": "ai_momentum",
   "starting_cash": 10000.0,
-  "cash": 2012.6721591949463,
+  "cash": 1733.8521518707275,
   "positions": {
     "WBD": {
       "qty": 47,
@@ -14,15 +14,15 @@
     "BIIB": {
       "qty": 1,
       "avg_price": 253.6199951171875,
-      "stop_price": 289.26998029436385,
-      "peak_price": 304.42999267578125,
+      "stop_price": 291.5228576660156,
+      "peak_price": 305.8699951171875,
       "sector": "Health Care",
       "partial_taken": false
     },
     "PDD": {
       "qty": 13,
       "avg_price": 88.16000366210938,
-      "stop_price": 86.33571297781808,
+      "stop_price": 86.61285509381976,
       "peak_price": 91.5199966430664,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -30,7 +30,7 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 168.13428388323103,
+      "stop_price": 170.82721165248327,
       "peak_price": 185.50999450683594,
       "sector": "Communication Services",
       "partial_taken": false
@@ -38,23 +38,23 @@
     "FTNT": {
       "qty": 5,
       "avg_price": 199.41000366210938,
-      "stop_price": 184.8028520856585,
-      "peak_price": 202.7899932861328,
+      "stop_price": 191.605708530971,
+      "peak_price": 208.00999450683594,
       "sector": "Information Technology",
       "partial_taken": false
     },
     "PANW": {
       "qty": 1,
       "avg_price": 496.6000061035156,
-      "stop_price": 459.471444266183,
-      "peak_price": 500.95001220703125,
+      "stop_price": 467.9290073939732,
+      "peak_price": 507.7099914550781,
       "sector": "Information Technology",
       "partial_taken": false
     },
     "AXON": {
       "qty": 2,
       "avg_price": 423.92999267578125,
-      "stop_price": 397.8142787388393,
+      "stop_price": 398.7949916294643,
       "peak_price": 440.5299987792969,
       "sector": "Industrials",
       "partial_taken": false
@@ -70,7 +70,7 @@
     "AMZN": {
       "qty": 3,
       "avg_price": 273.239990234375,
-      "stop_price": 262.0471409388951,
+      "stop_price": 262.62428283691406,
       "peak_price": 274.2099914550781,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -78,9 +78,17 @@
     "CPRT": {
       "qty": 19,
       "avg_price": 33.83000183105469,
-      "stop_price": 32.31857081821987,
+      "stop_price": 32.46142768859863,
       "peak_price": 34.13999938964844,
       "sector": "Industrials",
+      "partial_taken": false
+    },
+    "CEG": {
+      "qty": 1,
+      "avg_price": 278.82000732421875,
+      "stop_price": 259.9540230887277,
+      "peak_price": 278.82000732421875,
+      "sector": "Utilities",
       "partial_taken": false
     }
   },
@@ -2704,6 +2712,24 @@
         "atr14": 1.14,
         "relative_strength_20d": 0.0498
       }
+    },
+    {
+      "date": "2026-12-29T22:47:53.786026+00:00",
+      "symbol": "CEG",
+      "action": "BUY",
+      "qty": 1,
+      "price": 278.82,
+      "stop_price": 259.95,
+      "sector": "Utilities",
+      "reasoning": "Momentum giri\u015fi: fiyat SMA20 (257.96) ve SMA50 (257.88) \u00fczerinde, SPY'a g\u00f6re 20 g\u00fcnde %15.5 g\u00fc\u00e7l\u00fc, RSI=72.36 (<75, tepe de\u011fil). \u0130zleyen stop: 259.95 (2xATR).",
+      "indicators": {
+        "price": 278.82,
+        "sma20": 257.96,
+        "sma50": 257.88,
+        "rsi14": 72.36,
+        "atr14": 9.43,
+        "relative_strength_20d": 0.1554
+      }
     }
   ],
   "equity_history": [
@@ -3766,6 +3792,11 @@
       "date": "2026-12-29T02:36:27.775684+00:00",
       "equity": 9432.93,
       "cash": 2012.67
+    },
+    {
+      "date": "2026-12-29T22:47:54.105511+00:00",
+      "equity": 9480.79,
+      "cash": 1733.85
     }
   ]
 }

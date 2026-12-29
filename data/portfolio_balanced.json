@@ -1,12 +1,12 @@
 {
   "strategy": "balanced",
   "starting_cash": 10000.0,
-  "cash": 2458.54732131958,
+  "cash": 2477.867359161377,
   "positions": {
     "AMT": {
       "qty": 1,
       "avg_price": 184.57000732421875,
-      "stop_price": 197.57713971819197,
+      "stop_price": 197.61999729701452,
       "peak_price": 204.33999633789062,
       "sector": "Real Estate",
       "partial_taken": true
@@ -14,31 +14,31 @@
     "FOX": {
       "qty": 1,
       "avg_price": 59.58000183105469,
-      "stop_price": 63.12285396030971,
-      "peak_price": 66.16999816894531,
+      "stop_price": 63.42214366367885,
+      "peak_price": 66.26000213623047,
       "sector": "Communication Services",
       "partial_taken": true
     },
     "FOXA": {
       "qty": 1,
       "avg_price": 66.83000183105469,
-      "stop_price": 70.60370853969029,
-      "peak_price": 74.12999725341797,
+      "stop_price": 70.95228140694755,
+      "peak_price": 74.25,
       "sector": "Communication Services",
       "partial_taken": true
     },
     "CNC": {
       "qty": 34,
       "avg_price": 63.93000030517578,
-      "stop_price": 59.541426522391184,
-      "peak_price": 64.3499984741211,
+      "stop_price": 60.69285692487444,
+      "peak_price": 65.18000030517578,
       "sector": "Health Care",
       "partial_taken": false
     },
     "GWW": {
       "qty": 1,
       "avg_price": 1426.3499755859375,
-      "stop_price": 1378.791538783482,
+      "stop_price": 1380.5765380859375,
       "peak_price": 1433.1600341796875,
       "sector": "Industrials",
       "partial_taken": false
@@ -46,25 +46,25 @@
     "ALL": {
       "qty": 4,
       "avg_price": 263.739990234375,
-      "stop_price": 253.18855721609933,
-      "peak_price": 263.739990234375,
+      "stop_price": 254.20697675432478,
+      "peak_price": 264.739990234375,
       "sector": "Financials",
       "partial_taken": false
     },
     "DLTR": {
       "qty": 6,
       "avg_price": 153.5800018310547,
-      "stop_price": 143.64714922223772,
+      "stop_price": 143.6742902483259,
       "peak_price": 153.5800018310547,
       "sector": "Consumer Staples",
       "partial_taken": false
     },
-    "NCLH": {
-      "qty": 44,
-      "avg_price": 17.899999618530273,
-      "stop_price": 16.425713402884348,
-      "peak_price": 17.899999618530273,
-      "sector": "Consumer Discretionary",
+    "RSG": {
+      "qty": 3,
+      "avg_price": 251.83999633789062,
+      "stop_price": 244.85928344726562,
+      "peak_price": 251.83999633789062,
+      "sector": "Industrials",
       "partial_taken": false
     }
   },
@@ -5297,6 +5297,41 @@
         "atr14": 0.74,
         "volume_vs_avg20": 1.31
       }
+    },
+    {
+      "date": "2026-12-29T22:47:55.379127+00:00",
+      "symbol": "NCLH",
+      "action": "SELL",
+      "qty": 44,
+      "price": 17.61,
+      "pnl": -12.76,
+      "partial": false,
+      "sector": "Consumer Discretionary",
+      "reasoning": "Uzun vadeli trend (SMA200=17.89) k\u0131r\u0131ld\u0131, kalan pozisyon kapat\u0131ld\u0131. RSI14=46.01.",
+      "indicators": {
+        "price": 17.61,
+        "sma200": 17.89,
+        "rsi14": 46.01,
+        "atr14": 0.74,
+        "volume_vs_avg20": 1.02
+      }
+    },
+    {
+      "date": "2026-12-29T22:47:56.973732+00:00",
+      "symbol": "RSG",
+      "action": "BUY",
+      "qty": 3,
+      "price": 251.84,
+      "stop_price": 244.86,
+      "sector": "Industrials",
+      "reasoning": "Dengeli giri\u015f: uzun vadeli trend sa\u011flam (SMA200=221.4), RSI14=54.26 n\u00f6tr b\u00f6lgede, hacim ortalaman\u0131n 1.25x \u00fczerinde. \u0130zleyen stop: 244.86.",
+      "indicators": {
+        "price": 251.84,
+        "sma200": 221.4,
+        "rsi14": 54.26,
+        "atr14": 3.49,
+        "volume_vs_avg20": 1.25
+      }
     }
   ],
   "equity_history": [
@@ -6359,6 +6394,11 @@
       "date": "2026-12-29T02:36:32.514939+00:00",
       "equity": 9177.71,
       "cash": 2458.55
+    },
+    {
+      "date": "2026-12-29T22:47:57.321981+00:00",
+      "equity": 9189.8,
+      "cash": 2477.87
     }
   ]
 }

@@ -6,31 +6,31 @@
     "GILD": {
       "qty": 14,
       "avg_price": 161.97000122070312,
-      "stop_price": 155.79329806887566,
-      "peak_price": 165.60000610351562,
+      "stop_price": 156.4504598391115,
+      "peak_price": 165.88999938964844,
       "sector": "Health Care",
       "partial_taken": false
     },
     "AIZ": {
       "qty": 5,
       "avg_price": 303.7799987792969,
-      "stop_price": 292.89070783342635,
-      "peak_price": 305.67999267578125,
+      "stop_price": 293.56856863839283,
+      "peak_price": 306.0899963378906,
       "sector": "Financials",
       "partial_taken": false
     },
     "UNP": {
       "qty": 4,
       "avg_price": 288.8999938964844,
-      "stop_price": 280.10394396100725,
-      "peak_price": 292.9200134277344,
+      "stop_price": 281.5289306640625,
+      "peak_price": 293.4700012207031,
       "sector": "Industrials",
       "partial_taken": false
     },
     "WMT": {
       "qty": 6,
       "avg_price": 123.3499984741211,
-      "stop_price": 119.3820346945857,
+      "stop_price": 119.5688658036758,
       "peak_price": 124.70999908447266,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -38,7 +38,7 @@
     "AEE": {
       "qty": 5,
       "avg_price": 108.5999984741211,
-      "stop_price": 105.24964823041644,
+      "stop_price": 105.28000504629952,
       "peak_price": 109.7300033569336,
       "sector": "Utilities",
       "partial_taken": false
@@ -46,7 +46,7 @@
     "DUK": {
       "qty": 4,
       "avg_price": 127.58999633789062,
-      "stop_price": 124.76857021876744,
+      "stop_price": 124.80592836652484,
       "peak_price": 129.13999938964844,
       "sector": "Utilities",
       "partial_taken": false
@@ -54,15 +54,15 @@
     "SPG": {
       "qty": 1,
       "avg_price": 222.3800048828125,
-      "stop_price": 215.2988014270896,
-      "peak_price": 224.08999633789062,
+      "stop_price": 216.57923415582172,
+      "peak_price": 225.1300048828125,
       "sector": "Real Estate",
       "partial_taken": false
     },
     "GEHC": {
       "qty": 4,
       "avg_price": 79.05999755859375,
-      "stop_price": 76.07143184116909,
+      "stop_price": 76.23660959516253,
       "peak_price": 80.4000015258789,
       "sector": "Health Care",
       "partial_taken": false
@@ -70,7 +70,7 @@
     "ACGL": {
       "qty": 2,
       "avg_price": 102.37000274658203,
-      "stop_price": 99.86178697858539,
+      "stop_price": 100.04285839625767,
       "peak_price": 103.70999908447266,
       "sector": "Financials",
       "partial_taken": false
@@ -78,31 +78,31 @@
     "PPG": {
       "qty": 1,
       "avg_price": 116.04000091552734,
-      "stop_price": 109.4114270891462,
-      "peak_price": 117.23999786376953,
+      "stop_price": 109.74642671857562,
+      "peak_price": 117.3499984741211,
       "sector": "Materials",
       "partial_taken": false
     },
     "BALL": {
       "qty": 2,
       "avg_price": 63.97999954223633,
-      "stop_price": 61.67321913582938,
-      "peak_price": 65.30000305175781,
+      "stop_price": 62.20928464617048,
+      "peak_price": 65.7699966430664,
       "sector": "Materials",
       "partial_taken": false
     },
     "AOS": {
       "qty": 2,
       "avg_price": 61.2400016784668,
-      "stop_price": 58.07071576799665,
-      "peak_price": 61.65999984741211,
+      "stop_price": 58.178930146353586,
+      "peak_price": 61.720001220703125,
       "sector": "Industrials",
       "partial_taken": false
     },
     "CLX": {
       "qty": 1,
       "avg_price": 105.83999633789062,
-      "stop_price": 98.59535217285156,
+      "stop_price": 98.62392289297921,
       "peak_price": 105.83999633789062,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -110,16 +110,16 @@
     "BBY": {
       "qty": 3,
       "avg_price": 94.9800033569336,
-      "stop_price": 87.11411617546733,
-      "peak_price": 94.9800033569336,
+      "stop_price": 87.46354965194783,
+      "peak_price": 95.12000274658203,
       "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "CTSH": {
       "qty": 4,
       "avg_price": 61.060001373291016,
-      "stop_price": 56.501070976257324,
-      "peak_price": 61.060001373291016,
+      "stop_price": 57.049283845084055,
+      "peak_price": 61.40999984741211,
       "sector": "Information Technology",
       "partial_taken": false
     }
@@ -5477,6 +5477,11 @@
     {
       "date": "2026-12-29T02:36:30.154177+00:00",
       "equity": 9385.56,
+      "cash": 800.02
+    },
+    {
+      "date": "2026-12-29T22:47:55.346839+00:00",
+      "equity": 9396.21,
       "cash": 800.02
     }
   ]

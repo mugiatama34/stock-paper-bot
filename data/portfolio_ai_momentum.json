@@ -14,7 +14,7 @@
     "BIIB": {
       "qty": 1,
       "avg_price": 253.6199951171875,
-      "stop_price": 288.4202226911272,
+      "stop_price": 289.26998029436385,
       "peak_price": 304.42999267578125,
       "sector": "Health Care",
       "partial_taken": false
@@ -22,7 +22,7 @@
     "PDD": {
       "qty": 13,
       "avg_price": 88.16000366210938,
-      "stop_price": 86.0971429007394,
+      "stop_price": 86.33571297781808,
       "peak_price": 91.5199966430664,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -30,23 +30,23 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 165.50143432617188,
-      "peak_price": 184.47000122070312,
+      "stop_price": 168.13428388323103,
+      "peak_price": 185.50999450683594,
       "sector": "Communication Services",
       "partial_taken": false
     },
     "FTNT": {
       "qty": 5,
       "avg_price": 199.41000366210938,
-      "stop_price": 182.59495980398995,
-      "peak_price": 202.13999938964844,
+      "stop_price": 184.8028520856585,
+      "peak_price": 202.7899932861328,
       "sector": "Information Technology",
       "partial_taken": false
     },
     "PANW": {
       "qty": 1,
       "avg_price": 496.6000061035156,
-      "stop_price": 456.7157287597656,
+      "stop_price": 459.471444266183,
       "peak_price": 500.95001220703125,
       "sector": "Information Technology",
       "partial_taken": false
@@ -54,7 +54,7 @@
     "AXON": {
       "qty": 2,
       "avg_price": 423.92999267578125,
-      "stop_price": 397.41856166294644,
+      "stop_price": 397.8142787388393,
       "peak_price": 440.5299987792969,
       "sector": "Industrials",
       "partial_taken": false
@@ -70,7 +70,7 @@
     "AMZN": {
       "qty": 3,
       "avg_price": 273.239990234375,
-      "stop_price": 261.9585745675223,
+      "stop_price": 262.0471409388951,
       "peak_price": 274.2099914550781,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -78,7 +78,7 @@
     "CPRT": {
       "qty": 19,
       "avg_price": 33.83000183105469,
-      "stop_price": 32.200713293892996,
+      "stop_price": 32.31857081821987,
       "peak_price": 34.13999938964844,
       "sector": "Industrials",
       "partial_taken": false
@@ -3760,6 +3760,11 @@
     {
       "date": "2026-12-29T01:12:43.526710+00:00",
       "equity": NaN,
+      "cash": 2012.67
+    },
+    {
+      "date": "2026-12-29T02:36:27.775684+00:00",
+      "equity": 9432.93,
       "cash": 2012.67
     }
   ]

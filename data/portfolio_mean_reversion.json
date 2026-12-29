@@ -1,44 +1,36 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 330.7359218597412,
+  "cash": 800.0158939361572,
   "positions": {
     "GILD": {
       "qty": 14,
       "avg_price": 161.97000122070312,
-      "stop_price": 153.39979102272267,
-      "peak_price": 163.3300018310547,
+      "stop_price": 155.79329806887566,
+      "peak_price": 165.60000610351562,
       "sector": "Health Care",
       "partial_taken": false
     },
     "AIZ": {
       "qty": 5,
       "avg_price": 303.7799987792969,
-      "stop_price": 291.1847414289202,
-      "peak_price": 305.4100036621094,
+      "stop_price": 292.89070783342635,
+      "peak_price": 305.67999267578125,
       "sector": "Financials",
       "partial_taken": false
     },
     "UNP": {
       "qty": 4,
       "avg_price": 288.8999938964844,
-      "stop_price": 276.46608189174106,
-      "peak_price": 290.1000061035156,
+      "stop_price": 280.10394396100725,
+      "peak_price": 292.9200134277344,
       "sector": "Industrials",
-      "partial_taken": false
-    },
-    "TSCO": {
-      "qty": 27,
-      "avg_price": 35.36000061035156,
-      "stop_price": 33.488926206316265,
-      "peak_price": 36.529998779296875,
-      "sector": "Consumer Discretionary",
       "partial_taken": false
     },
     "WMT": {
       "qty": 6,
       "avg_price": 123.3499984741211,
-      "stop_price": 119.11932286186935,
+      "stop_price": 119.3820346945857,
       "peak_price": 124.70999908447266,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -46,7 +38,7 @@
     "AEE": {
       "qty": 5,
       "avg_price": 108.5999984741211,
-      "stop_price": 105.08941559576603,
+      "stop_price": 105.24964823041644,
       "peak_price": 109.7300033569336,
       "sector": "Utilities",
       "partial_taken": false
@@ -62,48 +54,48 @@
     "SPG": {
       "qty": 1,
       "avg_price": 222.3800048828125,
-      "stop_price": 214.27580961234307,
-      "peak_price": 223.6199951171875,
+      "stop_price": 215.2988014270896,
+      "peak_price": 224.08999633789062,
       "sector": "Real Estate",
       "partial_taken": false
     },
     "GEHC": {
       "qty": 4,
       "avg_price": 79.05999755859375,
-      "stop_price": 75.19785581316266,
-      "peak_price": 79.62999725341797,
+      "stop_price": 76.07143184116909,
+      "peak_price": 80.4000015258789,
       "sector": "Health Care",
       "partial_taken": false
     },
     "ACGL": {
       "qty": 2,
       "avg_price": 102.37000274658203,
-      "stop_price": 99.09678786141532,
-      "peak_price": 103.31999969482422,
+      "stop_price": 99.86178697858539,
+      "peak_price": 103.70999908447266,
       "sector": "Financials",
       "partial_taken": false
     },
     "PPG": {
       "qty": 1,
       "avg_price": 116.04000091552734,
-      "stop_price": 109.12821742466518,
-      "peak_price": 116.9800033569336,
+      "stop_price": 109.4114270891462,
+      "peak_price": 117.23999786376953,
       "sector": "Materials",
       "partial_taken": false
     },
     "BALL": {
       "qty": 2,
       "avg_price": 63.97999954223633,
-      "stop_price": 61.06035695757185,
-      "peak_price": 64.77999877929688,
+      "stop_price": 61.67321913582938,
+      "peak_price": 65.30000305175781,
       "sector": "Materials",
       "partial_taken": false
     },
     "AOS": {
       "qty": 2,
       "avg_price": 61.2400016784668,
-      "stop_price": 57.919107573372976,
-      "peak_price": 61.63999938964844,
+      "stop_price": 58.07071576799665,
+      "peak_price": 61.65999984741211,
       "sector": "Industrials",
       "partial_taken": false
     },
@@ -113,6 +105,22 @@
       "stop_price": 98.59535217285156,
       "peak_price": 105.83999633789062,
       "sector": "Consumer Staples",
+      "partial_taken": false
+    },
+    "BBY": {
+      "qty": 3,
+      "avg_price": 94.9800033569336,
+      "stop_price": 87.11411617546733,
+      "peak_price": 94.9800033569336,
+      "sector": "Consumer Discretionary",
+      "partial_taken": false
+    },
+    "CTSH": {
+      "qty": 4,
+      "avg_price": 61.060001373291016,
+      "stop_price": 56.501070976257324,
+      "peak_price": 61.060001373291016,
+      "sector": "Information Technology",
       "partial_taken": false
     }
   },
@@ -4356,6 +4364,58 @@
         "rsi14_prev": 27.06,
         "atr14": 2.9
       }
+    },
+    {
+      "date": "2026-12-29T02:36:27.787966+00:00",
+      "symbol": "TSCO",
+      "action": "SELL",
+      "qty": 27,
+      "price": 36.98,
+      "pnl": 43.74,
+      "partial": false,
+      "sector": "Consumer Discretionary",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=64.7, fiyat=36.98.",
+      "indicators": {
+        "price": 36.98,
+        "sma200": 34.59,
+        "rsi14": 64.7,
+        "rsi14_prev": 45.52,
+        "atr14": 1.13
+      }
+    },
+    {
+      "date": "2026-12-29T02:36:29.056202+00:00",
+      "symbol": "BBY",
+      "action": "BUY",
+      "qty": 3,
+      "price": 94.98,
+      "stop_price": 87.11,
+      "sector": "Consumer Discretionary",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 24.63 \u2192 35.44 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=80.19) \u00fczerinde. \u0130zleyen stop: 87.11.",
+      "indicators": {
+        "price": 94.98,
+        "sma200": 80.19,
+        "rsi14": 35.44,
+        "rsi14_prev": 24.63,
+        "atr14": 3.15
+      }
+    },
+    {
+      "date": "2026-12-29T02:36:29.628871+00:00",
+      "symbol": "CTSH",
+      "action": "BUY",
+      "qty": 4,
+      "price": 61.06,
+      "stop_price": 56.5,
+      "sector": "Information Technology",
+      "reasoning": "D\u00f6n\u00fc\u015f teyitli giri\u015f: RSI14 29.53 \u2192 37.65 (32 e\u015fi\u011fini yukar\u0131 k\u0131rd\u0131), fiyat uzun vadeli trend (SMA200=56.48) \u00fczerinde. \u0130zleyen stop: 56.50.",
+      "indicators": {
+        "price": 61.06,
+        "sma200": 56.48,
+        "rsi14": 37.65,
+        "rsi14_prev": 29.53,
+        "atr14": 1.82
+      }
     }
   ],
   "equity_history": [
@@ -5413,6 +5473,11 @@
       "date": "2026-12-29T01:12:43.551465+00:00",
       "equity": NaN,
       "cash": 330.74
+    },
+    {
+      "date": "2026-12-29T02:36:30.154177+00:00",
+      "equity": 9385.56,
+      "cash": 800.02
     }
   ]
 }

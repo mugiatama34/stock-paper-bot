@@ -1,20 +1,20 @@
 {
   "strategy": "balanced",
   "starting_cash": 10000.0,
-  "cash": 5222.58727645874,
+  "cash": 2458.54732131958,
   "positions": {
     "AMT": {
       "qty": 1,
       "avg_price": 184.57000732421875,
-      "stop_price": 197.12428065708704,
-      "peak_price": 204.2899932861328,
+      "stop_price": 197.57713971819197,
+      "peak_price": 204.33999633789062,
       "sector": "Real Estate",
       "partial_taken": true
     },
     "FOX": {
       "qty": 1,
       "avg_price": 59.58000183105469,
-      "stop_price": 62.944283621651785,
+      "stop_price": 63.12285396030971,
       "peak_price": 66.16999816894531,
       "sector": "Communication Services",
       "partial_taken": true
@@ -22,7 +22,7 @@
     "FOXA": {
       "qty": 1,
       "avg_price": 66.83000183105469,
-      "stop_price": 70.37513841901507,
+      "stop_price": 70.60370853969029,
       "peak_price": 74.12999725341797,
       "sector": "Communication Services",
       "partial_taken": true
@@ -30,7 +30,7 @@
     "CNC": {
       "qty": 34,
       "avg_price": 63.93000030517578,
-      "stop_price": 59.222855704171316,
+      "stop_price": 59.541426522391184,
       "peak_price": 64.3499984741211,
       "sector": "Health Care",
       "partial_taken": false
@@ -38,9 +38,33 @@
     "GWW": {
       "qty": 1,
       "avg_price": 1426.3499755859375,
-      "stop_price": 1376.955810546875,
+      "stop_price": 1378.791538783482,
       "peak_price": 1433.1600341796875,
       "sector": "Industrials",
+      "partial_taken": false
+    },
+    "ALL": {
+      "qty": 4,
+      "avg_price": 263.739990234375,
+      "stop_price": 253.18855721609933,
+      "peak_price": 263.739990234375,
+      "sector": "Financials",
+      "partial_taken": false
+    },
+    "DLTR": {
+      "qty": 6,
+      "avg_price": 153.5800018310547,
+      "stop_price": 143.64714922223772,
+      "peak_price": 153.5800018310547,
+      "sector": "Consumer Staples",
+      "partial_taken": false
+    },
+    "NCLH": {
+      "qty": 44,
+      "avg_price": 17.899999618530273,
+      "stop_price": 16.425713402884348,
+      "peak_price": 17.899999618530273,
+      "sector": "Consumer Discretionary",
       "partial_taken": false
     }
   },
@@ -5222,6 +5246,57 @@
         "atr14": 29.74,
         "volume_vs_avg20": 1.36
       }
+    },
+    {
+      "date": "2026-12-29T02:36:30.953268+00:00",
+      "symbol": "ALL",
+      "action": "BUY",
+      "qty": 4,
+      "price": 263.74,
+      "stop_price": 253.19,
+      "sector": "Financials",
+      "reasoning": "Dengeli giri\u015f: uzun vadeli trend sa\u011flam (SMA200=237.95), RSI14=45.16 n\u00f6tr b\u00f6lgede, hacim ortalaman\u0131n 1.03x \u00fczerinde. \u0130zleyen stop: 253.19.",
+      "indicators": {
+        "price": 263.74,
+        "sma200": 237.95,
+        "rsi14": 45.16,
+        "atr14": 5.28,
+        "volume_vs_avg20": 1.03
+      }
+    },
+    {
+      "date": "2026-12-29T02:36:31.465196+00:00",
+      "symbol": "DLTR",
+      "action": "BUY",
+      "qty": 6,
+      "price": 153.58,
+      "stop_price": 143.65,
+      "sector": "Consumer Staples",
+      "reasoning": "Dengeli giri\u015f: uzun vadeli trend sa\u011flam (SMA200=120.64), RSI14=54.45 n\u00f6tr b\u00f6lgede, hacim ortalaman\u0131n 1.15x \u00fczerinde. \u0130zleyen stop: 143.65.",
+      "indicators": {
+        "price": 153.58,
+        "sma200": 120.64,
+        "rsi14": 54.45,
+        "atr14": 4.97,
+        "volume_vs_avg20": 1.15
+      }
+    },
+    {
+      "date": "2026-12-29T02:36:31.971371+00:00",
+      "symbol": "NCLH",
+      "action": "BUY",
+      "qty": 44,
+      "price": 17.9,
+      "stop_price": 16.43,
+      "sector": "Consumer Discretionary",
+      "reasoning": "Dengeli giri\u015f: uzun vadeli trend sa\u011flam (SMA200=17.89), RSI14=47.41 n\u00f6tr b\u00f6lgede, hacim ortalaman\u0131n 1.31x \u00fczerinde. \u0130zleyen stop: 16.43.",
+      "indicators": {
+        "price": 17.9,
+        "sma200": 17.89,
+        "rsi14": 47.41,
+        "atr14": 0.74,
+        "volume_vs_avg20": 1.31
+      }
     }
   ],
   "equity_history": [
@@ -6279,6 +6354,11 @@
       "date": "2026-12-29T01:12:43.564379+00:00",
       "equity": NaN,
       "cash": 5222.59
+    },
+    {
+      "date": "2026-12-29T02:36:32.514939+00:00",
+      "equity": 9177.71,
+      "cash": 2458.55
     }
   ]
 }

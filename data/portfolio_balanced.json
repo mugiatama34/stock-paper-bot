@@ -1,28 +1,20 @@
 {
   "strategy": "balanced",
   "starting_cash": 10000.0,
-  "cash": 2477.867359161377,
+  "cash": 2674.627353668213,
   "positions": {
-    "AMT": {
-      "qty": 1,
-      "avg_price": 184.57000732421875,
-      "stop_price": 197.61999729701452,
-      "peak_price": 204.33999633789062,
-      "sector": "Real Estate",
-      "partial_taken": true
-    },
     "FOX": {
       "qty": 1,
       "avg_price": 59.58000183105469,
-      "stop_price": 63.42214366367885,
-      "peak_price": 66.26000213623047,
+      "stop_price": 63.50785173688616,
+      "peak_price": 66.2699966430664,
       "sector": "Communication Services",
       "partial_taken": true
     },
     "FOXA": {
       "qty": 1,
       "avg_price": 66.83000183105469,
-      "stop_price": 70.95228140694755,
+      "stop_price": 71.07085309709821,
       "peak_price": 74.25,
       "sector": "Communication Services",
       "partial_taken": true
@@ -30,7 +22,7 @@
     "CNC": {
       "qty": 34,
       "avg_price": 63.93000030517578,
-      "stop_price": 60.69285692487444,
+      "stop_price": 60.96414293561663,
       "peak_price": 65.18000030517578,
       "sector": "Health Care",
       "partial_taken": false
@@ -38,7 +30,7 @@
     "GWW": {
       "qty": 1,
       "avg_price": 1426.3499755859375,
-      "stop_price": 1380.5765380859375,
+      "stop_price": 1381.282958984375,
       "peak_price": 1433.1600341796875,
       "sector": "Industrials",
       "partial_taken": false
@@ -46,7 +38,7 @@
     "ALL": {
       "qty": 4,
       "avg_price": 263.739990234375,
-      "stop_price": 254.20697675432478,
+      "stop_price": 254.34713527134485,
       "peak_price": 264.739990234375,
       "sector": "Financials",
       "partial_taken": false
@@ -54,7 +46,7 @@
     "DLTR": {
       "qty": 6,
       "avg_price": 153.5800018310547,
-      "stop_price": 143.6742902483259,
+      "stop_price": 144.11214556012834,
       "peak_price": 153.5800018310547,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -62,7 +54,7 @@
     "RSG": {
       "qty": 3,
       "avg_price": 251.83999633789062,
-      "stop_price": 244.85928344726562,
+      "stop_price": 245.01571001325334,
       "peak_price": 251.83999633789062,
       "sector": "Industrials",
       "partial_taken": false
@@ -5332,6 +5324,20 @@
         "atr14": 3.49,
         "volume_vs_avg20": 1.25
       }
+    },
+    {
+      "date": "2026-12-30T22:53:07.840948+00:00",
+      "symbol": "AMT",
+      "action": "SELL",
+      "qty": 1,
+      "price": 196.76,
+      "pnl": 12.19,
+      "partial": false,
+      "sector": "Real Estate",
+      "reasoning": "\u0130zleyen stop tetiklendi (197.94), zirveden geri \u00e7ekilme.",
+      "indicators": {
+        "stop_price": 197.94
+      }
     }
   ],
   "equity_history": [
@@ -6404,6 +6410,11 @@
       "date": "2026-12-30T00:58:21.458055+00:00",
       "equity": 9189.8,
       "cash": 2477.87
+    },
+    {
+      "date": "2026-12-30T22:53:08.273820+00:00",
+      "equity": 9121.29,
+      "cash": 2674.63
     }
   ]
 }

@@ -14,7 +14,7 @@
     "BIIB": {
       "qty": 1,
       "avg_price": 253.6199951171875,
-      "stop_price": 291.55212838309154,
+      "stop_price": 291.84141322544644,
       "peak_price": 305.8699951171875,
       "sector": "Health Care",
       "partial_taken": false
@@ -22,7 +22,7 @@
     "CHTR": {
       "qty": 1,
       "avg_price": 149.60000610351562,
-      "stop_price": 171.75428336007255,
+      "stop_price": 172.08285522460938,
       "peak_price": 185.50999450683594,
       "sector": "Communication Services",
       "partial_taken": false
@@ -30,7 +30,7 @@
     "FTNT": {
       "qty": 5,
       "avg_price": 199.41000366210938,
-      "stop_price": 198.1971479143415,
+      "stop_price": 198.52596173967635,
       "peak_price": 214.82000732421875,
       "sector": "Information Technology",
       "partial_taken": false
@@ -38,7 +38,7 @@
     "PANW": {
       "qty": 1,
       "avg_price": 496.6000061035156,
-      "stop_price": 481.9385550362723,
+      "stop_price": 481.97095162527904,
       "peak_price": 522.9199829101562,
       "sector": "Information Technology",
       "partial_taken": false
@@ -46,7 +46,7 @@
     "AXON": {
       "qty": 2,
       "avg_price": 423.92999267578125,
-      "stop_price": 399.5587812151228,
+      "stop_price": 401.5585675920759,
       "peak_price": 440.5299987792969,
       "sector": "Industrials",
       "partial_taken": false
@@ -54,7 +54,7 @@
     "MRNA": {
       "qty": 2,
       "avg_price": 252.1199951171875,
-      "stop_price": 221.9114488874163,
+      "stop_price": 222.25000871930803,
       "peak_price": 259.8800048828125,
       "sector": "Health Care",
       "partial_taken": false
@@ -62,7 +62,7 @@
     "AMZN": {
       "qty": 3,
       "avg_price": 273.239990234375,
-      "stop_price": 262.79856872558594,
+      "stop_price": 263.49142674037387,
       "peak_price": 274.2099914550781,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -70,7 +70,7 @@
     "CPRT": {
       "qty": 19,
       "avg_price": 33.83000183105469,
-      "stop_price": 32.52214241027832,
+      "stop_price": 32.72999899727957,
       "peak_price": 34.13999938964844,
       "sector": "Industrials",
       "partial_taken": false
@@ -3817,6 +3817,11 @@
     {
       "date": "2026-12-31T00:40:07.011444+00:00",
       "equity": 9499.29,
+      "cash": 2852.11
+    },
+    {
+      "date": "2026-12-31T22:46:35.426434+00:00",
+      "equity": 9447.74,
       "cash": 2852.11
     }
   ]

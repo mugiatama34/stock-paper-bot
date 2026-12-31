@@ -1,12 +1,12 @@
 {
   "strategy": "mean_reversion",
   "starting_cash": 10000.0,
-  "cash": 800.0158939361572,
+  "cash": 2927.685838699341,
   "positions": {
     "GILD": {
       "qty": 14,
       "avg_price": 161.97000122070312,
-      "stop_price": 156.57855694778624,
+      "stop_price": 156.74564240301564,
       "peak_price": 165.88999938964844,
       "sector": "Health Care",
       "partial_taken": false
@@ -14,33 +14,17 @@
     "AIZ": {
       "qty": 5,
       "avg_price": 303.7799987792969,
-      "stop_price": 294.06231580461775,
+      "stop_price": 294.8649935041155,
       "peak_price": 306.0899963378906,
       "sector": "Financials",
-      "partial_taken": false
-    },
-    "UNP": {
-      "qty": 4,
-      "avg_price": 288.8999938964844,
-      "stop_price": 282.0664324079241,
-      "peak_price": 293.4700012207031,
-      "sector": "Industrials",
       "partial_taken": false
     },
     "WMT": {
       "qty": 6,
       "avg_price": 123.3499984741211,
-      "stop_price": 119.65219842855444,
+      "stop_price": 119.94660568237305,
       "peak_price": 124.70999908447266,
       "sector": "Consumer Staples",
-      "partial_taken": false
-    },
-    "AEE": {
-      "qty": 5,
-      "avg_price": 108.5999984741211,
-      "stop_price": 105.4210752759661,
-      "peak_price": 109.7300033569336,
-      "sector": "Utilities",
       "partial_taken": false
     },
     "DUK": {
@@ -59,18 +43,10 @@
       "sector": "Real Estate",
       "partial_taken": false
     },
-    "GEHC": {
-      "qty": 4,
-      "avg_price": 79.05999755859375,
-      "stop_price": 76.55446652003697,
-      "peak_price": 80.4000015258789,
-      "sector": "Health Care",
-      "partial_taken": false
-    },
     "ACGL": {
       "qty": 2,
       "avg_price": 102.37000274658203,
-      "stop_price": 100.04285839625767,
+      "stop_price": 100.20196533203125,
       "peak_price": 103.70999908447266,
       "sector": "Financials",
       "partial_taken": false
@@ -78,7 +54,7 @@
     "PPG": {
       "qty": 1,
       "avg_price": 116.04000091552734,
-      "stop_price": 110.1464263371059,
+      "stop_price": 110.57539176940918,
       "peak_price": 117.3499984741211,
       "sector": "Materials",
       "partial_taken": false
@@ -86,23 +62,15 @@
     "BALL": {
       "qty": 2,
       "avg_price": 63.97999954223633,
-      "stop_price": 62.31553486415318,
+      "stop_price": 62.50035694667271,
       "peak_price": 65.7699966430664,
       "sector": "Materials",
-      "partial_taken": false
-    },
-    "AOS": {
-      "qty": 2,
-      "avg_price": 61.2400016784668,
-      "stop_price": 58.30125045776367,
-      "peak_price": 61.720001220703125,
-      "sector": "Industrials",
       "partial_taken": false
     },
     "CLX": {
       "qty": 1,
       "avg_price": 105.83999633789062,
-      "stop_price": 98.69803019932338,
+      "stop_price": 98.95249366760254,
       "peak_price": 105.83999633789062,
       "sector": "Consumer Staples",
       "partial_taken": false
@@ -110,7 +78,7 @@
     "BBY": {
       "qty": 3,
       "avg_price": 94.9800033569336,
-      "stop_price": 87.95040184223505,
+      "stop_price": 88.10891789908754,
       "peak_price": 95.12000274658203,
       "sector": "Consumer Discretionary",
       "partial_taken": false
@@ -118,8 +86,8 @@
     "CTSH": {
       "qty": 4,
       "avg_price": 61.060001373291016,
-      "stop_price": 57.24839128766741,
-      "peak_price": 61.40999984741211,
+      "stop_price": 57.50910690852574,
+      "peak_price": 61.560001373291016,
       "sector": "Information Technology",
       "partial_taken": false
     }
@@ -4416,6 +4384,78 @@
         "rsi14_prev": 29.53,
         "atr14": 1.82
       }
+    },
+    {
+      "date": "2026-12-31T22:46:36.027520+00:00",
+      "symbol": "UNP",
+      "action": "SELL",
+      "qty": 4,
+      "price": 288.77,
+      "pnl": -0.52,
+      "partial": false,
+      "sector": "Industrials",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=55.94, fiyat=288.77.",
+      "indicators": {
+        "price": 288.77,
+        "sma200": 277.47,
+        "rsi14": 55.94,
+        "rsi14_prev": 47.74,
+        "atr14": 4.21
+      }
+    },
+    {
+      "date": "2026-12-31T22:46:36.626763+00:00",
+      "symbol": "AEE",
+      "action": "SELL",
+      "qty": 5,
+      "price": 107.31,
+      "pnl": -6.45,
+      "partial": false,
+      "sector": "Utilities",
+      "reasoning": "Uzun vadeli trend (SMA200) k\u0131r\u0131ld\u0131, \u00e7\u0131k\u0131\u015f. RSI14=43.35, fiyat=107.31.",
+      "indicators": {
+        "price": 107.31,
+        "sma200": 107.73,
+        "rsi14": 43.35,
+        "rsi14_prev": 41.09,
+        "atr14": 1.71
+      }
+    },
+    {
+      "date": "2026-12-31T22:46:36.935805+00:00",
+      "symbol": "GEHC",
+      "action": "SELL",
+      "qty": 4,
+      "price": 79.07,
+      "pnl": 0.04,
+      "partial": false,
+      "sector": "Health Care",
+      "reasoning": "RSI toparland\u0131 (>55), d\u00f6n\u00fc\u015f tamamland\u0131. RSI14=56.17, fiyat=79.07.",
+      "indicators": {
+        "price": 79.07,
+        "sma200": 70.16,
+        "rsi14": 56.17,
+        "rsi14_prev": 44.94,
+        "atr14": 1.4
+      }
+    },
+    {
+      "date": "2026-12-31T22:46:37.269255+00:00",
+      "symbol": "AOS",
+      "action": "SELL",
+      "qty": 2,
+      "price": 59.88,
+      "pnl": -2.72,
+      "partial": false,
+      "sector": "Industrials",
+      "reasoning": "Uzun vadeli trend (SMA200) k\u0131r\u0131ld\u0131, \u00e7\u0131k\u0131\u015f. RSI14=31.39, fiyat=59.88.",
+      "indicators": {
+        "price": 59.88,
+        "sma200": 60.73,
+        "rsi14": 31.39,
+        "rsi14_prev": 28.52,
+        "atr14": 1.33
+      }
     }
   ],
   "equity_history": [
@@ -5498,6 +5538,11 @@
       "date": "2026-12-31T00:40:07.042786+00:00",
       "equity": 9331.46,
       "cash": 800.02
+    },
+    {
+      "date": "2026-12-31T22:46:37.581244+00:00",
+      "equity": 9281.22,
+      "cash": 2927.69
     }
   ]
 }

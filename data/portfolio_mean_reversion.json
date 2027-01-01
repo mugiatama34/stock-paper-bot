@@ -46,7 +46,7 @@
     "ACGL": {
       "qty": 2,
       "avg_price": 102.37000274658203,
-      "stop_price": 100.20196533203125,
+      "stop_price": 100.20285906110492,
       "peak_price": 103.70999908447266,
       "sector": "Financials",
       "partial_taken": false
@@ -86,7 +86,7 @@
     "CTSH": {
       "qty": 4,
       "avg_price": 61.060001373291016,
-      "stop_price": 57.50910690852574,
+      "stop_price": 57.50999995640346,
       "peak_price": 61.560001373291016,
       "sector": "Information Technology",
       "partial_taken": false
@@ -5546,6 +5546,11 @@
     },
     {
       "date": "2027-01-01T00:56:15.860552+00:00",
+      "equity": 9281.22,
+      "cash": 2927.69
+    },
+    {
+      "date": "2027-01-01T22:51:13.162684+00:00",
       "equity": 9281.22,
       "cash": 2927.69
     }
